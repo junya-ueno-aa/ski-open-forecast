@@ -1,0 +1,100 @@
+[
+ {
+  "area": "長野県小谷村",
+  "elevation": "800〜1,704m",
+  "formalName": "つがいけマウンテンリゾート",
+  "id": "tsugaike",
+  "lat": 36.745,
+  "lon": 137.87,
+  "name": "栂池高原",
+  "officialUrl": "https://www.tsugaike.gr.jp/snow",
+  "tenkiUrl": "https://tenki.jp/lite/season/ski/3/23/15131/",
+  "elevM": 1200
+ },
+ {
+  "area": "長野県立科町",
+  "elevation": "1,530〜1,830m",
+  "formalName": "白樺高原国際スキー場",
+  "id": "shirakaba",
+  "lat": 36.16,
+  "lon": 138.24,
+  "name": "白樺高原国際",
+  "officialUrl": "https://whitebirch.co.jp/kokusai/",
+  "tenkiUrl": "https://tenki.jp/lite/season/ski/3/23/15150/",
+  "elevM": 1650
+ },
+ {
+  "area": "長野県小海町",
+  "elevation": "1,400〜1,700m",
+  "formalName": "シャトレーゼスキーバレー小海",
+  "id": "koumi",
+  "lat": 36.09,
+  "lon": 138.48,
+  "name": "小海",
+  "officialUrl": "https://koumi.chateraiseski.jp/",
+  "tenkiUrl": "https://tenki.jp/lite/season/ski/3/23/15170/",
+  "elevM": 1550
+ },
+ {
+  "area": "長野県上田市",
+  "elevation": "1,270〜1,580m",
+  "formalName": "菅平高原スノーリゾート",
+  "id": "sugadaira",
+  "lat": 36.54,
+  "lon": 138.32,
+  "name": "菅平高原",
+  "officialUrl": "https://sugadaira-snowresort.com/",
+  "tenkiUrl": "https://tenki.jp/lite/season/ski/3/23/15105/",
+  "elevM": 1400
+ },
+ {
+  "area": "長野県長和町",
+  "elevation": "1,350〜1,807m",
+  "formalName": "ブランシュたかやまスキーリゾート",
+  "id": "blanche",
+  "lat": 36.24,
+  "lon": 138.24,
+  "name": "ブランシュたかやま",
+  "officialUrl": "https://blanche-ski.com/",
+  "tenkiUrl": "https://tenki.jp/lite/season/ski/3/23/15165/",
+  "elevM": 1550
+ },
+ {
+  "area": "群馬県片品村",
+  "elevation": "1,200〜1,800m",
+  "formalName": "オグナほたかスキー場",
+  "id": "ogna",
+  "lat": 36.75,
+  "lon": 139.06,
+  "name": "オグナほたか",
+  "officialUrl": "https://k-hotaka.jp/ogna/",
+  "tenkiUrl": "https://tenki.jp/lite/season/ski/3/13/14110/",
+  "elevM": 1500
+ },
+ {
+  "area": "福島県檜枝岐村",
+  "elevation": "915〜1,087m",
+  "forecastSource": "open-meteo",
+  "formalName": "尾瀬檜枝岐温泉スキー場",
+  "id": "hinoemata",
+  "lat": 37.032,
+  "lon": 139.386,
+  "name": "檜枝岐温泉",
+  "officialUrl": "https://www.oze-info.jp/ozh_shop/ski/",
+  "seasonText": "土日祝日・冬休みのみ営業（2026年12月19日～2027年3月22日予定）",
+  "tenkiUrl": "https://tenki.jp/lite/leisure/2/10/40/52671/",
+  "elevM": 1000
+ },
+ {
+  "area": "福島県南会津町",
+  "elevation": "838〜1,200m",
+  "formalName": "会津高原だいくらスキー場",
+  "id": "daikura",
+  "lat": 37.12,
+  "lon": 139.62,
+  "name": "だいくら",
+  "officialUrl": "https://daikura.net/",
+  "tenkiUrl": "https://tenki.jp/lite/season/ski/2/10/12515/",
+  "elevM": 1000
+ }
+]

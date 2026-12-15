@@ -1,0 +1,1344 @@
+{
+ "updatedAt": "2026-12-15T10:00:32+09:00",
+ "resorts": [
+  {
+   "id": "tsugaike",
+   "name": "栂池高原",
+   "formalName": "つがいけマウンテンリゾート",
+   "area": "長野県小谷村",
+   "elevation": "800〜1,704m",
+   "officialUrl": "https://www.tsugaike.gr.jp/snow",
+   "tenkiUrl": "https://tenki.jp/lite/season/ski/3/23/15131/",
+   "forecastSource": "tenki",
+   "report": {
+    "forecast": [
+     {
+      "date": "2026-12-15",
+      "weather": "曇一時雪",
+      "high": 0,
+      "low": -4,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "曇時々晴",
+      "high": 2,
+      "low": -5,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雪のち雨",
+      "high": 6,
+      "low": -2,
+      "snowfallCm": 11
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "雪のち曇",
+      "high": 1,
+      "low": -4,
+      "snowfallCm": 6
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "曇一時雪",
+      "high": 0,
+      "low": -4,
+      "snowfallCm": 1
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -1,
+      "low": -4,
+      "snowfallCm": 29
+     },
+     {
+      "date": "2026-12-21",
+      "weather": "曇のち雪",
+      "high": 2,
+      "low": -4,
+      "snowfallCm": 12
+     }
+    ],
+    "status": "一部滑走可",
+    "snowQuality": "湿り雪",
+    "depthCm": 80,
+    "past24Cm": 0,
+    "seasonText": "2026年12月上旬～2027年5月5日",
+    "fetchedAt": "2026-12-15T10:00:32+09:00"
+   },
+   "stale": false,
+   "modelForecast": {
+    "forecast": [
+     {
+      "date": "2026-12-14",
+      "weather": "霧雨",
+      "high": 4,
+      "low": -1,
+      "snowfallCm": 8,
+      "snowfallMinCm": 3,
+      "snowfallMaxCm": 10,
+      "models": 4
+     },
+     {
+      "date": "2026-12-15",
+      "weather": "霧雨",
+      "high": 0,
+      "low": -4,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 2,
+      "models": 4
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "曇",
+      "high": 3,
+      "low": -4,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雪",
+      "high": 5,
+      "low": -2,
+      "snowfallCm": 14,
+      "snowfallMinCm": 9,
+      "snowfallMaxCm": 28,
+      "models": 4
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "雪",
+      "high": 5,
+      "low": -3,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 22,
+      "models": 4
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "雪",
+      "high": 3,
+      "low": -4,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 4,
+      "models": 4
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -1,
+      "low": -6,
+      "snowfallCm": 18,
+      "snowfallMinCm": 3,
+      "snowfallMaxCm": 53,
+      "models": 4
+     }
+    ],
+    "past24Cm": 3,
+    "modelsUsed": [
+     "ECMWF",
+     "GFS",
+     "気象庁JMA",
+     "ICON"
+    ],
+    "elevM": 1200
+   },
+   "officialSnippet": [
+    "【12/15(火)～】つがいけマウンテンリゾート各施設営業時間のご案内",
+    "スノースポーツ指導等営業活動利用規約 改定のご案内",
+    "長野県のスキー場がおすすめの理由は？積雪量や雪質など魅力・選び方まとめ"
+   ],
+   "course": {
+    "officialNote": "積雪は山頂駅80cm・山麓駅0cm（12月14日7:50現在）。ハンの木高速ペアより下部は滑走不可",
+    "openCourses": "ハンの木コース上部、栂の森ゲレンデ",
+    "openLifts": "ゴンドラリフト「イヴ」、ハンの木高速ペアリフト、つが第２ペアリフト",
+    "sourceUrl": "https://www.tsugaike.gr.jp/archives/19361",
+    "summary": "一部滑走可（上部のハンの木コース上部・栂の森のみ）",
+    "updatedAt": "2026-12-14"
+   }
+  },
+  {
+   "id": "shirakaba",
+   "name": "白樺高原国際",
+   "formalName": "白樺高原国際スキー場",
+   "area": "長野県立科町",
+   "elevation": "1,530〜1,830m",
+   "officialUrl": "https://whitebirch.co.jp/kokusai/",
+   "tenkiUrl": "https://tenki.jp/lite/season/ski/3/23/15150/",
+   "forecastSource": "tenki",
+   "report": {
+    "forecast": [
+     {
+      "date": "2026-12-15",
+      "weather": "曇時々晴",
+      "high": 0,
+      "low": -5,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "曇のち晴",
+      "high": 2,
+      "low": -4,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雪のち雨",
+      "high": 6,
+      "low": -2,
+      "snowfallCm": 3
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "晴",
+      "high": 3,
+      "low": -4,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "曇",
+      "high": 2,
+      "low": -4,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -3,
+      "low": -6,
+      "snowfallCm": 49
+     },
+     {
+      "date": "2026-12-21",
+      "weather": "雪",
+      "high": 1,
+      "low": -6,
+      "snowfallCm": 14
+     }
+    ],
+    "status": "オープン前",
+    "snowQuality": null,
+    "depthCm": null,
+    "past24Cm": 2,
+    "seasonText": "2026年12月12日～2027年3月28日",
+    "fetchedAt": "2026-12-15T10:00:32+09:00"
+   },
+   "stale": false,
+   "modelForecast": {
+    "forecast": [
+     {
+      "date": "2026-12-14",
+      "weather": "雪",
+      "high": 3,
+      "low": -4,
+      "snowfallCm": 10,
+      "snowfallMinCm": 5,
+      "snowfallMaxCm": 12,
+      "models": 4
+     },
+     {
+      "date": "2026-12-15",
+      "weather": "雪",
+      "high": -1,
+      "low": -6,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 1,
+      "models": 4
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "霧雨",
+      "high": 1,
+      "low": -6,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雨",
+      "high": 4,
+      "low": -4,
+      "snowfallCm": 13,
+      "snowfallMinCm": 4,
+      "snowfallMaxCm": 19,
+      "models": 4
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "曇",
+      "high": 4,
+      "low": -5,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "曇",
+      "high": 2,
+      "low": -5,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -4,
+      "low": -8,
+      "snowfallCm": 31,
+      "snowfallMinCm": 2,
+      "snowfallMaxCm": 75,
+      "models": 4
+     }
+    ],
+    "past24Cm": 5,
+    "modelsUsed": [
+     "ECMWF",
+     "GFS",
+     "気象庁JMA",
+     "ICON"
+    ],
+    "elevM": 1650
+   },
+   "officialSnippet": [
+    "12月16日以降の営業について",
+    "12月17日（木）までは営業を確定といたします。 17日以降の営業につきましては、17日が雨予報となっている為 17日のお昼頃に、翌日以降の営業の案内を決定させていただきます。 ご承知ください。",
+    "12月15日（火）の営業について"
+   ],
+   "course": {
+    "officialNote": "暖かい日が続き降雪作業ができなかったため延期",
+    "openCourses": null,
+    "openLifts": null,
+    "sourceUrl": "https://whitebirch.co.jp/kokusai/",
+    "summary": "オープン延期中（12月12日予定を延期、新たな日程は未発表）",
+    "updatedAt": "2026-12-14"
+   }
+  },
+  {
+   "id": "koumi",
+   "name": "小海",
+   "formalName": "シャトレーゼスキーバレー小海",
+   "area": "長野県小海町",
+   "elevation": "1,400〜1,700m",
+   "officialUrl": "https://koumi.chateraiseski.jp/",
+   "tenkiUrl": "https://tenki.jp/lite/season/ski/3/23/15170/",
+   "forecastSource": "tenki",
+   "report": {
+    "forecast": [
+     {
+      "date": "2026-12-15",
+      "weather": "曇時々晴",
+      "high": 1,
+      "low": -4,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "曇のち晴",
+      "high": 3,
+      "low": -3,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雪のち雨",
+      "high": 6,
+      "low": -1,
+      "snowfallCm": 3
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "晴",
+      "high": 5,
+      "low": -4,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "曇",
+      "high": 3,
+      "low": -4,
+      "snowfallCm": 1
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -2,
+      "low": -5,
+      "snowfallCm": 55
+     },
+     {
+      "date": "2026-12-21",
+      "weather": "雪",
+      "high": 2,
+      "low": -5,
+      "snowfallCm": 18
+     }
+    ],
+    "status": "オープン前",
+    "snowQuality": null,
+    "depthCm": null,
+    "past24Cm": 0,
+    "seasonText": "2026年12月15日～2027年3月25日",
+    "fetchedAt": "2026-12-15T10:00:32+09:00"
+   },
+   "stale": false,
+   "modelForecast": {
+    "forecast": [
+     {
+      "date": "2026-12-14",
+      "weather": "雨",
+      "high": 3,
+      "low": -3,
+      "snowfallCm": 5,
+      "snowfallMinCm": 1,
+      "snowfallMaxCm": 12,
+      "models": 4
+     },
+     {
+      "date": "2026-12-15",
+      "weather": "霧雨",
+      "high": -1,
+      "low": -4,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 1,
+      "models": 4
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "霧雨",
+      "high": 1,
+      "low": -5,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 1,
+      "models": 4
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雨",
+      "high": 5,
+      "low": -2,
+      "snowfallCm": 6,
+      "snowfallMinCm": 3,
+      "snowfallMaxCm": 8,
+      "models": 4
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "曇",
+      "high": 5,
+      "low": -3,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "曇",
+      "high": 4,
+      "low": -4,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -2,
+      "low": -7,
+      "snowfallCm": 28,
+      "snowfallMinCm": 1,
+      "snowfallMaxCm": 57,
+      "models": 4
+     }
+    ],
+    "past24Cm": 3,
+    "modelsUsed": [
+     "ECMWF",
+     "GFS",
+     "気象庁JMA",
+     "ICON"
+    ],
+    "elevM": 1550
+   },
+   "officialSnippet": [
+    "12月15日（火）のオープンは延期となりました。12月19日（土）オープン予定（12/7更新）",
+    "25-26シーズン営業終了しました",
+    "シャトレーゼスキーバレー小海 オープン延期のお知らせ"
+   ],
+   "course": {
+    "officialNote": null,
+    "openCourses": null,
+    "openLifts": null,
+    "sourceUrl": "https://koumi.chateraiseski.jp/",
+    "summary": "オープン前（12月15日予定を延期し、12月19日オープン予定）",
+    "updatedAt": "2026-12-14"
+   }
+  },
+  {
+   "id": "sugadaira",
+   "name": "菅平高原",
+   "formalName": "菅平高原スノーリゾート",
+   "area": "長野県上田市",
+   "elevation": "1,270〜1,580m",
+   "officialUrl": "https://sugadaira-snowresort.com/",
+   "tenkiUrl": "https://tenki.jp/lite/season/ski/3/23/15105/",
+   "forecastSource": "tenki",
+   "report": {
+    "forecast": [
+     {
+      "date": "2026-12-15",
+      "weather": "曇時々晴",
+      "high": 2,
+      "low": -4,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "晴",
+      "high": 5,
+      "low": -5,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雪のち雨",
+      "high": 6,
+      "low": -2,
+      "snowfallCm": 3
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "晴",
+      "high": 6,
+      "low": -2,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "曇",
+      "high": 3,
+      "low": -2,
+      "snowfallCm": 1
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -2,
+      "low": -4,
+      "snowfallCm": 37
+     },
+     {
+      "date": "2026-12-21",
+      "weather": "曇のち雪",
+      "high": 3,
+      "low": -4,
+      "snowfallCm": 8
+     }
+    ],
+    "status": "一部滑走可",
+    "snowQuality": "人工雪",
+    "depthCm": 30,
+    "past24Cm": 0,
+    "seasonText": "2026年11月下旬～2027年3月31日",
+    "fetchedAt": "2026-12-15T10:00:32+09:00"
+   },
+   "stale": false,
+   "modelForecast": {
+    "forecast": [
+     {
+      "date": "2026-12-14",
+      "weather": "霧雨",
+      "high": 3,
+      "low": -2,
+      "snowfallCm": 6,
+      "snowfallMinCm": 1,
+      "snowfallMaxCm": 7,
+      "models": 4
+     },
+     {
+      "date": "2026-12-15",
+      "weather": "霧雨",
+      "high": 0,
+      "low": -5,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "曇時々晴",
+      "high": 2,
+      "low": -5,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雨",
+      "high": 5,
+      "low": -2,
+      "snowfallCm": 3,
+      "snowfallMinCm": 2,
+      "snowfallMaxCm": 12,
+      "models": 4
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "霧雨",
+      "high": 4,
+      "low": -4,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "雪",
+      "high": 2,
+      "low": -4,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -3,
+      "low": -7,
+      "snowfallCm": 20,
+      "snowfallMinCm": 1,
+      "snowfallMaxCm": 57,
+      "models": 4
+     }
+    ],
+    "past24Cm": 2,
+    "modelsUsed": [
+     "ECMWF",
+     "GFS",
+     "気象庁JMA",
+     "ICON"
+    ],
+    "elevM": 1400
+   },
+   "officialSnippet": [
+    "【更新 12/7】営業休止のお知らせと今後の営業予定"
+   ],
+   "course": {
+    "officialNote": "ダボス・オオマツ・ツバクロ各エリアはコンディションが整い次第OPEN",
+    "openCourses": "裏太郎ファミリー イースト（一部OPEN）",
+    "openLifts": "裏太郎クワッド",
+    "sourceUrl": "https://sugadaira-snowresort.com/condition/",
+    "summary": "一部滑走可（裏太郎ファミリーイーストのみ一部OPEN）",
+    "updatedAt": "2026-12-14"
+   }
+  },
+  {
+   "id": "blanche",
+   "name": "ブランシュたかやま",
+   "formalName": "ブランシュたかやまスキーリゾート",
+   "area": "長野県長和町",
+   "elevation": "1,350〜1,807m",
+   "officialUrl": "https://blanche-ski.com/",
+   "tenkiUrl": "https://tenki.jp/lite/season/ski/3/23/15165/",
+   "forecastSource": "tenki",
+   "report": {
+    "forecast": [
+     {
+      "date": "2026-12-15",
+      "weather": "曇時々晴",
+      "high": 1,
+      "low": -5,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "曇のち晴",
+      "high": 2,
+      "low": -4,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雪のち雨",
+      "high": 6,
+      "low": -2,
+      "snowfallCm": 8
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "晴",
+      "high": 3,
+      "low": -3,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "曇",
+      "high": 2,
+      "low": -3,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -3,
+      "low": -7,
+      "snowfallCm": 50
+     },
+     {
+      "date": "2026-12-21",
+      "weather": "雪時々止む",
+      "high": 1,
+      "low": -6,
+      "snowfallCm": 12
+     }
+    ],
+    "status": "オープン前",
+    "snowQuality": null,
+    "depthCm": null,
+    "past24Cm": 0,
+    "seasonText": "2026年12月12日～2027年3月28日",
+    "fetchedAt": "2026-12-15T10:00:32+09:00"
+   },
+   "stale": false,
+   "modelForecast": {
+    "forecast": [
+     {
+      "date": "2026-12-14",
+      "weather": "雪",
+      "high": 3,
+      "low": -3,
+      "snowfallCm": 8,
+      "snowfallMinCm": 4,
+      "snowfallMaxCm": 12,
+      "models": 4
+     },
+     {
+      "date": "2026-12-15",
+      "weather": "雪",
+      "high": -1,
+      "low": -5,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 1,
+      "models": 4
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "霧雨",
+      "high": 2,
+      "low": -5,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雨",
+      "high": 4,
+      "low": -3,
+      "snowfallCm": 10,
+      "snowfallMinCm": 8,
+      "snowfallMaxCm": 13,
+      "models": 4
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "曇",
+      "high": 5,
+      "low": -4,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "曇",
+      "high": 3,
+      "low": -4,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -3,
+      "low": -7,
+      "snowfallCm": 29,
+      "snowfallMinCm": 2,
+      "snowfallMaxCm": 72,
+      "models": 4
+     }
+    ],
+    "past24Cm": 5,
+    "modelsUsed": [
+     "ECMWF",
+     "GFS",
+     "気象庁JMA",
+     "ICON"
+    ],
+    "elevM": 1550
+   },
+   "officialSnippet": [
+    "本日のリフト・コース営業状況",
+    "ブランシュたかやまスキーリゾート　26-27シーズンオープン延期のお知らせ",
+    "ブランシュではより多くのウインタースポーツを楽しむ皆さんに”SolidSnow”を味わって頂きたい、そんな思いから2025年12月よりスノーボードの滑走解禁をしていきます。"
+   ],
+   "course": {
+    "officialNote": "高温と降雨により降雪作業が進まず延期。12月19日は目標",
+    "openCourses": null,
+    "openLifts": null,
+    "sourceUrl": "https://blanche-ski.com/",
+    "summary": "オープン前（12月12日予定を延期し、12月19日オープンを目指す）",
+    "updatedAt": "2026-12-14"
+   }
+  },
+  {
+   "id": "ogna",
+   "name": "オグナほたか",
+   "formalName": "オグナほたかスキー場",
+   "area": "群馬県片品村",
+   "elevation": "1,200〜1,800m",
+   "officialUrl": "https://k-hotaka.jp/ogna/",
+   "tenkiUrl": "https://tenki.jp/lite/season/ski/3/13/14110/",
+   "forecastSource": "tenki",
+   "report": {
+    "forecast": [
+     {
+      "date": "2026-12-15",
+      "weather": "晴のち曇",
+      "high": 1,
+      "low": -5,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "晴",
+      "high": 3,
+      "low": -6,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雪か雨のち晴",
+      "high": 3,
+      "low": -4,
+      "snowfallCm": 7
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "曇",
+      "high": 2,
+      "low": -3,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "曇",
+      "high": 1,
+      "low": -4,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -3,
+      "low": -5,
+      "snowfallCm": 45
+     },
+     {
+      "date": "2026-12-21",
+      "weather": "雪時々止む",
+      "high": 0,
+      "low": -5,
+      "snowfallCm": 11
+     }
+    ],
+    "status": "オープン前",
+    "snowQuality": null,
+    "depthCm": null,
+    "past24Cm": 0,
+    "seasonText": "2026年12月25日～2027年3月22日",
+    "fetchedAt": "2026-12-15T10:00:32+09:00"
+   },
+   "stale": false,
+   "modelForecast": {
+    "forecast": [
+     {
+      "date": "2026-12-14",
+      "weather": "雪",
+      "high": 2,
+      "low": -3,
+      "snowfallCm": 6,
+      "snowfallMinCm": 4,
+      "snowfallMaxCm": 12,
+      "models": 4
+     },
+     {
+      "date": "2026-12-15",
+      "weather": "雪",
+      "high": 0,
+      "low": -6,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 1,
+      "models": 4
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "曇",
+      "high": 2,
+      "low": -6,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雪",
+      "high": 2,
+      "low": -4,
+      "snowfallCm": 8,
+      "snowfallMinCm": 2,
+      "snowfallMaxCm": 9,
+      "models": 4
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "雪",
+      "high": 3,
+      "low": -3,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 4,
+      "models": 4
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "雪",
+      "high": 0,
+      "low": -4,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 6,
+      "models": 4
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -4,
+      "low": -7,
+      "snowfallCm": 16,
+      "snowfallMinCm": 3,
+      "snowfallMaxCm": 51,
+      "models": 4
+     }
+    ],
+    "past24Cm": 2,
+    "modelsUsed": [
+     "ECMWF",
+     "GFS",
+     "気象庁JMA",
+     "ICON"
+    ],
+    "elevM": 1500
+   },
+   "officialSnippet": [
+    "26-27シーズン営業期間（･･･",
+    "オープン日のお知らせ",
+    "コースマップ・リフト運行状況はこちら"
+   ],
+   "course": {
+    "officialNote": "営業期間は2026年12月25日〜2027年3月22日予定（積雪状況により変更の場合あり）",
+    "openCourses": null,
+    "openLifts": null,
+    "sourceUrl": "https://k-hotaka.jp/ogna/news/3112/",
+    "summary": "オープン前（12月25日オープン予定）",
+    "updatedAt": "2026-12-14"
+   }
+  },
+  {
+   "id": "hinoemata",
+   "name": "檜枝岐温泉",
+   "formalName": "尾瀬檜枝岐温泉スキー場",
+   "area": "福島県檜枝岐村",
+   "elevation": "915〜1,087m",
+   "officialUrl": "https://www.oze-info.jp/ozh_shop/ski/",
+   "tenkiUrl": "https://tenki.jp/lite/leisure/2/10/40/52671/",
+   "forecastSource": "open-meteo",
+   "report": {
+    "status": null,
+    "snowQuality": null,
+    "depthCm": null,
+    "past24Cm": 2,
+    "seasonText": "土日祝日・冬休みのみ営業（2026年12月19日～2027年3月22日予定）",
+    "forecast": [
+     {
+      "date": "2026-12-14",
+      "weather": "雪",
+      "high": 5,
+      "low": -1,
+      "snowfallCm": 1,
+      "snowfallMinCm": 1,
+      "snowfallMaxCm": 4,
+      "models": 4
+     },
+     {
+      "date": "2026-12-15",
+      "weather": "霧雨",
+      "high": 2,
+      "low": -3,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 1,
+      "models": 4
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "霧雨",
+      "high": 4,
+      "low": -3,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雨",
+      "high": 8,
+      "low": 0,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 2,
+      "models": 4
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "雪",
+      "high": 5,
+      "low": 0,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 7,
+      "models": 4
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "雪",
+      "high": 4,
+      "low": -1,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 4,
+      "models": 4
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": 0,
+      "low": -4,
+      "snowfallCm": 13,
+      "snowfallMinCm": 2,
+      "snowfallMaxCm": 30,
+      "models": 4
+     }
+    ],
+    "fetchedAt": "2026-12-15T10:00:32+09:00"
+   },
+   "stale": false,
+   "modelForecast": {
+    "forecast": [
+     {
+      "date": "2026-12-14",
+      "weather": "雪",
+      "high": 5,
+      "low": -1,
+      "snowfallCm": 1,
+      "snowfallMinCm": 1,
+      "snowfallMaxCm": 4,
+      "models": 4
+     },
+     {
+      "date": "2026-12-15",
+      "weather": "霧雨",
+      "high": 2,
+      "low": -3,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 1,
+      "models": 4
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "霧雨",
+      "high": 4,
+      "low": -3,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雨",
+      "high": 8,
+      "low": 0,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 2,
+      "models": 4
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "雪",
+      "high": 5,
+      "low": 0,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 7,
+      "models": 4
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "雪",
+      "high": 4,
+      "low": -1,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 4,
+      "models": 4
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": 0,
+      "low": -4,
+      "snowfallCm": 13,
+      "snowfallMinCm": 2,
+      "snowfallMaxCm": 30,
+      "models": 4
+     }
+    ],
+    "past24Cm": 2,
+    "modelsUsed": [
+     "ECMWF",
+     "GFS",
+     "気象庁JMA",
+     "ICON"
+    ],
+    "elevM": 1000
+   },
+   "officialSnippet": [
+    "営業スケジュール",
+    "土日祝日、冬休みのみ営業",
+    "※積雪状況により営業日及び終了日が変更になる"
+   ],
+   "course": {
+    "officialNote": null,
+    "openCourses": null,
+    "openLifts": null,
+    "sourceUrl": "https://www.oze-info.jp/ozh_shop/ski/",
+    "summary": "オープン前（12月19日オープン予定、土日祝日・冬休みのみ営業）",
+    "updatedAt": "2026-12-15"
+   }
+  },
+  {
+   "id": "daikura",
+   "name": "だいくら",
+   "formalName": "会津高原だいくらスキー場",
+   "area": "福島県南会津町",
+   "elevation": "838〜1,200m",
+   "officialUrl": "https://daikura.net/",
+   "tenkiUrl": "https://tenki.jp/lite/season/ski/2/10/12515/",
+   "forecastSource": "tenki",
+   "report": {
+    "forecast": [
+     {
+      "date": "2026-12-15",
+      "weather": "曇時々晴",
+      "high": 2,
+      "low": -4,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "晴",
+      "high": 3,
+      "low": -5,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雪のち雨",
+      "high": 6,
+      "low": -3,
+      "snowfallCm": 2
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "曇のち雪",
+      "high": 3,
+      "low": -1,
+      "snowfallCm": 5
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "雪のち曇",
+      "high": 1,
+      "low": -3,
+      "snowfallCm": 1
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": -2,
+      "low": -4,
+      "snowfallCm": 39
+     },
+     {
+      "date": "2026-12-21",
+      "weather": "雪時々止む",
+      "high": 2,
+      "low": -5,
+      "snowfallCm": 10
+     }
+    ],
+    "status": "オープン前",
+    "snowQuality": null,
+    "depthCm": null,
+    "past24Cm": 0,
+    "seasonText": "2026年12月19日～2027年3月22日",
+    "fetchedAt": "2026-12-15T10:00:32+09:00"
+   },
+   "stale": false,
+   "modelForecast": {
+    "forecast": [
+     {
+      "date": "2026-12-14",
+      "weather": "霧雨",
+      "high": 4,
+      "low": -1,
+      "snowfallCm": 4,
+      "snowfallMinCm": 1,
+      "snowfallMaxCm": 7,
+      "models": 4
+     },
+     {
+      "date": "2026-12-15",
+      "weather": "霧雨",
+      "high": 1,
+      "low": -3,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 1,
+      "models": 4
+     },
+     {
+      "date": "2026-12-16",
+      "weather": "霧雨",
+      "high": 4,
+      "low": -3,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-17",
+      "weather": "雨",
+      "high": 7,
+      "low": -2,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 2,
+      "models": 4
+     },
+     {
+      "date": "2026-12-18",
+      "weather": "雪",
+      "high": 5,
+      "low": 0,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 3,
+      "models": 4
+     },
+     {
+      "date": "2026-12-19",
+      "weather": "雪",
+      "high": 3,
+      "low": -2,
+      "snowfallCm": 1,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 1,
+      "models": 4
+     },
+     {
+      "date": "2026-12-20",
+      "weather": "雪",
+      "high": 0,
+      "low": -4,
+      "snowfallCm": 10,
+      "snowfallMinCm": 2,
+      "snowfallMaxCm": 30,
+      "models": 4
+     }
+    ],
+    "past24Cm": 2,
+    "modelsUsed": [
+     "ECMWF",
+     "GFS",
+     "気象庁JMA",
+     "ICON"
+    ],
+    "elevM": 1000
+   },
+   "officialSnippet": [
+    "滑走距離 1500m　高低差 130m",
+    "滑走距離 800m　高低差 80m",
+    "滑走距離 600m　高低差 80m"
+   ],
+   "course": {
+    "officialNote": null,
+    "openCourses": null,
+    "openLifts": null,
+    "sourceUrl": "https://daikura.net/",
+    "summary": "オープン前（12月19日オープン予定）",
+    "updatedAt": "2026-12-15"
+   }
+  }
+ ]
+}

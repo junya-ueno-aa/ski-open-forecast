@@ -1,0 +1,33 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  background: #eef3f8; color: #16324a; }
+@media (prefers-color-scheme: dark) { body { background: #0e1a26; color: #dcebf7; } }
+header { padding: 20px 16px 4px; max-width: 1100px; margin: auto; }
+h1 { margin: 0; font-size: 1.5rem; }
+.updated { opacity: .75; font-size: .9rem; }
+main { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px; padding: 14px 16px; max-width: 1100px; margin: auto; }
+.card { background: rgba(255,255,255,.75); border-radius: 14px; padding: 14px 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+@media (prefers-color-scheme: dark) { .card { background: rgba(255,255,255,.06); } }
+.card h2 { margin: 0 0 2px; font-size: 1.15rem; }
+.formal { opacity: .7; font-size: .82rem; margin: 0 0 8px; }
+.badges { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; }
+.badge { font-size: .78rem; padding: 2px 9px; border-radius: 999px; background: #d7e6f5; color: #16324a; }
+.badge.open { background: #bfe8c8; } .badge.partial { background: #ffe3a3; }
+.badge.closed { background: #e3e3e3; } .badge.stale { background: #f5c6c6; }
+.big { display: flex; gap: 18px; margin: 8px 0; }
+.big div { text-align: center; }
+.big b { display: block; font-size: 1.6rem; line-height: 1.1; }
+.big span { font-size: .75rem; opacity: .75; }
+.forecast { display: flex; gap: 4px; align-items: flex-end; margin: 10px 0 4px; }
+.day { flex: 1; text-align: center; font-size: .68rem; }
+.bar { background: #5aa9e6; border-radius: 3px 3px 0 0; margin: 2px auto 0; width: 70%; min-height: 2px; }
+.day .cm { font-weight: 700; font-size: .75rem; }
+.detail { font-size: .86rem; line-height: 1.55; margin: 6px 0; }
+.detail b { opacity: .8; }
+.links { font-size: .85rem; margin-top: 8px; }
+a { color: #1a6fc4; }
+footer { max-width: 1100px; margin: auto; padding: 4px 16px 28px; font-size: .8rem; opacity: .8; line-height: 1.6; }
+svg.map { width: 100%; height: auto; background: rgba(120,170,220,.12); border-radius: 10px; margin-top: 8px; }
