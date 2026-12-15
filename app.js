@@ -182,10 +182,17 @@ function chipsHtml(model, type, heading) {
   }).join("")}</ul>`;
 }
 
+async function fetchJson(url) {
+  // GitHub Pagesは max-age=600 のキャッシュを返すため、旧い空の
+  // pistes.json 等が残ると地図が出なくなる。常に最新を取りに行く。
+  const r = await fetch(url, {cache: "no-store"});
+  if (!r.ok) throw new Error(`${url}: ${r.status}`);
+  return r.json();
+}
 async function main() {
   const [data, pistes] = await Promise.all([
-    fetch("data.json").then(r => r.json()),
-    fetch("pistes.json").then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    fetchJson("data.json"),
+    fetchJson("pistes.json").catch(() => fetchJson("pistes.json")).catch(() => ({})),
   ]);
   document.getElementById("title").textContent =
     `${fmtDate(data.updatedAt).split(" ")[0]} スキー場の雪情報`;
