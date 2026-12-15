@@ -80,3 +80,45 @@ svg.map{width:100%;max-width:320px;height:auto;display:block;margin:0 auto;
 .links{font-size:13px;margin-top:12px}
 a{color:var(--accent)}
 footer{padding:16px 2px 0;font-size:12px;color:var(--muted);line-height:1.7}
+
+/* ---- コース地図（元共有版仕様） ---- */
+.toggle{font-size:14px;margin-top:6px;padding:4px 8px 4px 0;min-height:36px}
+.detail{font-size:14px;line-height:1.6;padding-top:12px}
+.banner{border-radius:16px;padding:8px 12px;font-size:14px;font-weight:400;margin:0 0 8px}
+.banner.ok{background:#dff3e9;color:var(--text)}
+.banner .b-open{color:#0e8a57}
+.banner .b-lift{color:#b95d10}
+.banner.closed{background:#e3edf4;color:#5d7488;font-weight:700}
+.banner.warn{background:#fbeed3;color:#a86408;font-weight:700}
+svg.map{width:100%;max-width:none;height:320px;border-radius:16px;background:var(--surface-alt)}
+svg.map text{font-family:inherit}
+svg.map .attrib{font-size:9px;fill:#5f7a8f}
+.legend{gap:4px 16px;margin:8px 0 0;color:#5f7a8f}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:20px;margin:0}
+.legend .lg-open{border-top:5px solid #0e9f5a}
+.legend .lg-closed{border-top:2px solid #b6c2cb}
+.legend .lg-unknown{border-top:2px solid #9db8cc}
+.legend .lg-lift{border-top:5px dashed #e07b24}
+.noname{font-size:12px;color:#5f7a8f;margin:4px 0}
+.chip-head{font-size:12px;font-weight:700;color:#5f7a8f;margin:8px 0 0}
+.chips{list-style:none;padding:0;margin:4px 0 0}
+.chip{display:inline-flex;align-items:center;gap:6px;border:none;background:var(--surface-alt);
+  padding:2px 8px;color:var(--text)}
+.chip i{width:8px;height:8px;border-radius:50%;flex:none}
+.chip.open{font-weight:700;background:#dff3e9;color:var(--text)}
+.chip.open i{width:10px;height:10px}
+.chip.open.lift{background:rgba(224,123,36,.18)}
+.chip.closed{color:#5f7a8f;text-decoration:line-through}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.map-fallback{border-radius:16px;background:var(--surface-alt);padding:16px;font-size:14px;color:#5f7a8f}
+@media (prefers-color-scheme:dark){
+  .banner.ok{background:#123a2a}
+  .banner .b-open{color:#3ecf8e}
+  .banner .b-lift{color:#f5a65b}
+  .banner.closed{background:#1a364e;color:#93aec2}
+  .banner.warn{background:#42320f;color:#f0b35c}
+  .legend,.noname,.chip-head,.chip.closed{color:#93aec2}
+  .chip.open{background:#123a2a}
+  svg.map .tile{filter:invert(90%) hue-rotate(180deg) brightness(.85) contrast(.9)}
+}

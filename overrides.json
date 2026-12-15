@@ -1,1 +1,73 @@
-{"_comment":"公式サイトで確認した滑走可コース/稼働リフト/公式発表。自動取得できない項目のため、確認したらここを更新する（updatedAt必須）。表示側では更新日時を明示する。","blanche":{"officialNote":"高温と降雨により降雪作業が進まず延期。12月19日は目標","openCourses":null,"openLifts":null,"sourceUrl":"https://blanche-ski.com/","summary":"オープン前（12月12日予定を延期し、12月19日オープンを目指す）","updatedAt":"2026-12-14"},"daikura":{"officialNote":null,"openCourses":null,"openLifts":null,"sourceUrl":"https://daikura.net/","summary":"オープン前（12月19日オープン予定）","updatedAt":"2026-12-15"},"hinoemata":{"officialNote":null,"openCourses":null,"openLifts":null,"sourceUrl":"https://www.oze-info.jp/ozh_shop/ski/","summary":"オープン前（12月19日オープン予定、土日祝日・冬休みのみ営業）","updatedAt":"2026-12-15"},"koumi":{"officialNote":null,"openCourses":null,"openLifts":null,"sourceUrl":"https://koumi.chateraiseski.jp/","summary":"オープン前（12月15日予定を延期し、12月19日オープン予定）","updatedAt":"2026-12-14"},"ogna":{"officialNote":"営業期間は2026年12月25日〜2027年3月22日予定（積雪状況により変更の場合あり）","openCourses":null,"openLifts":null,"sourceUrl":"https://k-hotaka.jp/ogna/news/3112/","summary":"オープン前（12月25日オープン予定）","updatedAt":"2026-12-14"},"shirakaba":{"officialNote":"暖かい日が続き降雪作業ができなかったため延期","openCourses":null,"openLifts":null,"sourceUrl":"https://whitebirch.co.jp/kokusai/","summary":"オープン延期中（12月12日予定を延期、新たな日程は未発表）","updatedAt":"2026-12-14"},"sugadaira":{"officialNote":"ダボス・オオマツ・ツバクロ各エリアはコンディションが整い次第OPEN","openCourses":"裏太郎ファミリー イースト（一部OPEN）","openLifts":"裏太郎クワッド","sourceUrl":"https://sugadaira-snowresort.com/condition/","summary":"一部滑走可（裏太郎ファミリーイーストのみ一部OPEN）","updatedAt":"2026-12-14"},"tsugaike":{"officialNote":"積雪は山頂駅80cm・山麓駅0cm（12月14日7:50現在）。ハンの木高速ペアより下部は滑走不可","openCourses":"ハンの木コース上部、栂の森ゲレンデ","openLifts":"ゴンドラリフト「イヴ」、ハンの木高速ペアリフト、つが第２ペアリフト","sourceUrl":"https://www.tsugaike.gr.jp/archives/19361","summary":"一部滑走可（上部のハンの木コース上部・栂の森のみ）","updatedAt":"2026-12-14"}}
+{
+ "_comment": "公式サイトで確認した滑走可コース/稼働リフト/公式発表。自動取得できない項目のため、確認したらここを更新する（updatedAt必須）。表示側では更新日時を明示する。",
+ "blanche": {
+  "officialNote": "高温と降雨により降雪作業が進まず延期。12月19日は目標",
+  "openCourses": null,
+  "openLifts": null,
+  "sourceUrl": "https://blanche-ski.com/",
+  "summary": "オープン前（12月12日予定を延期し、12月19日オープンを目指す）",
+  "updatedAt": "2026-12-14"
+ },
+ "daikura": {
+  "officialNote": null,
+  "openCourses": null,
+  "openLifts": null,
+  "sourceUrl": "https://daikura.net/",
+  "summary": "オープン前（12月19日オープン予定）",
+  "updatedAt": "2026-12-15"
+ },
+ "hinoemata": {
+  "officialNote": null,
+  "openCourses": null,
+  "openLifts": null,
+  "sourceUrl": "https://www.oze-info.jp/ozh_shop/ski/",
+  "summary": "オープン前（12月19日オープン予定、土日祝日・冬休みのみ営業）",
+  "updatedAt": "2026-12-15"
+ },
+ "koumi": {
+  "officialNote": null,
+  "openCourses": null,
+  "openLifts": null,
+  "sourceUrl": "https://koumi.chateraiseski.jp/",
+  "summary": "オープン前（12月15日予定を延期し、12月19日オープン予定）",
+  "updatedAt": "2026-12-14"
+ },
+ "ogna": {
+  "officialNote": "営業期間は2026年12月25日〜2027年3月22日予定（積雪状況により変更の場合あり）",
+  "openCourses": null,
+  "openLifts": null,
+  "sourceUrl": "https://k-hotaka.jp/ogna/news/3112/",
+  "summary": "オープン前（12月25日オープン予定）",
+  "updatedAt": "2026-12-14"
+ },
+ "shirakaba": {
+  "officialNote": "暖かい日が続き降雪作業ができなかったため延期",
+  "openCourses": null,
+  "openLifts": null,
+  "sourceUrl": "https://whitebirch.co.jp/kokusai/",
+  "summary": "オープン延期中（12月12日予定を延期、新たな日程は未発表）",
+  "updatedAt": "2026-12-14"
+ },
+ "sugadaira": {
+  "officialNote": "ダボス・オオマツ・ツバクロ各エリアはコンディションが整い次第OPEN",
+  "openCourses": "裏太郎ファミリー イースト（一部OPEN）",
+  "openLifts": "裏太郎クワッド",
+  "sourceUrl": "https://sugadaira-snowresort.com/condition/",
+  "summary": "一部滑走可（裏太郎ファミリーイーストのみ一部OPEN）",
+  "updatedAt": "2026-12-14"
+ },
+ "tsugaike": {
+  "officialNote": "積雪は山頂駅80cm・山麓駅0cm（12月14日7:50現在）。ハンの木高速ペアより下部は滑走不可",
+  "openCourses": "ハンの木コース上部、栂の森ゲレンデ",
+  "openLifts": "ゴンドラリフト「イヴ」、ハンの木高速ペアリフト、つが第２ペアリフト",
+  "sourceUrl": "https://www.tsugaike.gr.jp/archives/19361",
+  "summary": "一部滑走可（上部のハンの木コース上部・栂の森のみ）",
+  "updatedAt": "2026-12-14",
+  "mapOpenCourses": [
+   "Han-no-ki Slope"
+  ],
+  "mapOpenLifts": [
+   "Eve Gondola"
+  ]
+ }
+}
