@@ -188,12 +188,19 @@ def parse_open_meteo_multi(resort, today):
     lapse = -0.0065 * (resort["elevM"] - grid_elev)  # ゲレンデ標高への気温補正
     daily = data["daily"]
     forecast = []
-    for i, date in enumerate(daily["time"][:7]):
+    # past_days=1 のため daily の先頭は前日。今日以降の7日だけを使う
+    today_str = today.isoformat() if hasattr(today, "isoformat") else str(today)
+    day_idx = [i for i, d in enumerate(daily["time"]) if d >= today_str][:7]
+    for i in day_idx:
+        date = daily["time"][i]
         snows, highs, lows = [], [], []
         for m in MODELS:
-            precip = daily.get(f"precipitation_sum_{m}", [None] * 7)[i]
-            tmax = daily.get(f"temperature_2m_max_{m}", [None] * 7)[i]
-            tmin = daily.get(f"temperature_2m_min_{m}", [None] * 7)[i]
+            def at(key):
+                vals = daily.get(f"{key}_{m}") or []
+                return vals[i] if i < len(vals) else None
+            precip = at("precipitation_sum")
+            tmax = at("temperature_2m_max")
+            tmin = at("temperature_2m_min")
             if precip is None or tmax is None or tmin is None:
                 continue
             tmax_c, tmin_c = tmax + lapse, tmin + lapse
@@ -203,7 +210,8 @@ def parse_open_meteo_multi(resort, today):
             lows.append(tmin_c)
         if not snows:
             continue
-        code = daily.get(f"weather_code_{MODELS[0]}", [3] * 7)[i]
+        codes = daily.get(f"weather_code_{MODELS[0]}") or []
+        code = codes[i] if i < len(codes) else 3
         forecast.append({
             "date": date,
             "weather": WEATHER_CODES.get(code, "曇"),
@@ -216,15 +224,22 @@ def parse_open_meteo_multi(resort, today):
         })
     if not forecast:
         raise ValueError("open-meteo multi-model forecast empty")
-    # 過去24時間: モデルごとに時間降水×雪水比を合計し中央値
+    # 過去24時間: 現在時刻(JST)から遡る24時間分をモデルごとに合計し中央値
+    # （hourly は past_days=1 + forecast_days=7 の全期間を含むため末尾は未来）
     hourly = data.get("hourly", {})
+    times = hourly.get("time") or []
+    now_jst = datetime.now(JST).replace(tzinfo=None)
+    window = [i for i, t in enumerate(times)
+              if now_jst - timedelta(hours=24)
+              < datetime.fromisoformat(t) <= now_jst]
     past = []
     for m in MODELS:
         precip_h = hourly.get(f"precipitation_{m}") or []
         temp_h = hourly.get(f"temperature_2m_{m}") or []
-        if len(precip_h) >= 24 and len(temp_h) >= 24:
-            total = sum((p or 0) * snow_ratio((t or 0) + lapse) / 10
-                        for p, t in zip(precip_h[-24:], temp_h[-24:]))
+        if window and len(precip_h) > window[-1] and len(temp_h) > window[-1]:
+            total = sum((precip_h[i] or 0)
+                        * snow_ratio((temp_h[i] or 0) + lapse) / 10
+                        for i in window)
             past.append(total)
     return {
         "forecast": forecast,

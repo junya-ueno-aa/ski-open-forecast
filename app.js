@@ -2,8 +2,13 @@
 const esc = s => String(s ?? "").replace(/[&<>"']/g,
   c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtDate = iso => {
-  const d = new Date(iso);
-  return `${d.getMonth()+1}月${d.getDate()}日 ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`;
+  // 閲覧者のタイムゾーンによらず日本時間で表示する
+  const parts = new Intl.DateTimeFormat("ja-JP", {
+    timeZone: "Asia/Tokyo", month: "numeric", day: "numeric",
+    hour: "2-digit", minute: "2-digit", hourCycle: "h23",
+  }).formatToParts(new Date(iso));
+  const get = t => parts.find(p => p.type === t)?.value ?? "";
+  return `${get("month")}月${get("day")}日 ${get("hour")}:${get("minute")}`;
 };
 const WD = ["日","月","火","水","木","金","土"];
 const statusClass = s => !s ? "closed"
@@ -52,9 +57,8 @@ async function main() {
     fetch("data.json").then(r => r.json()),
     fetch("pistes.json").then(r => r.ok ? r.json() : {}).catch(() => ({})),
   ]);
-  const upd = new Date(data.updatedAt);
   document.getElementById("title").textContent =
-    `${upd.getMonth()+1}月${upd.getDate()}日 スキー場の雪情報`;
+    `${fmtDate(data.updatedAt).split(" ")[0]} スキー場の雪情報`;
   document.getElementById("updated").textContent =
     `${fmtDate(data.updatedAt)} 時点（毎朝自動更新）`;
 

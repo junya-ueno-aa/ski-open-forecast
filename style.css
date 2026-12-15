@@ -33,9 +33,10 @@ h1{margin:0;font-size:19px;font-weight:700}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;
   padding:14px 16px}
 .card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
-.card h2{margin:0;font-size:20px;line-height:1.25}
-.place{color:var(--muted);font-size:12px;margin-left:8px;font-weight:400;white-space:nowrap}
-.pill{flex:none;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;
+.card h2{margin:0;font-size:20px;line-height:1.25;min-width:0}
+.place{color:var(--muted);font-size:12px;margin-left:8px;font-weight:400}
+.pill{flex:0 1 auto;max-width:58%;text-align:center;overflow-wrap:anywhere;
+  font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;
   color:var(--closed);background:var(--closed-bg)}
 .pill.open{color:var(--open);background:var(--open-bg)}
 .pill.partial{color:var(--warn);background:var(--warn-bg)}
