@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スキー場の雪情報</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>スキー場の雪情報</h1>
+  <p id="updated" class="updated">読み込み中…</p>
+</header>
+<main id="board"></main>
+<footer>
+  <p>積雪・滑走可否・降雪予報は tenki.jp（日本気象協会）のスキー場ページから毎朝取得しています。
+  檜枝岐温泉は tenki.jp にスキー場ページがないため、降雪予報は複数モデル（ECMWF・GFS・気象庁JMA・ICON）の中央値です（ゲレンデ標高で気温補正し、雪水比で再計算）。他場にも参考として併記しています。
+  滑走可コース・稼働リフトは公式サイト確認分で、確認日を表示しています。最新情報は各公式サイトをご確認ください。</p>
+  <p>コース形状 © OpenStreetMap contributors（取得できた場合のみ表示）</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
