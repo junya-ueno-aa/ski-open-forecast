@@ -120,5 +120,5 @@ svg.map .attrib{font-size:9px;fill:#5f7a8f}
   .banner.warn{background:#42320f;color:#f0b35c}
   .legend,.noname,.chip-head,.chip.closed{color:#93aec2}
   .chip.open{background:#123a2a}
-  svg.map .tile{filter:invert(90%) hue-rotate(180deg) brightness(.85) contrast(.9)}
+  svg.map{background:#173f42}
 }

@@ -75,6 +75,18 @@ def fetch(lat, lon):
 
 
 def main():
+    # pistes.jsonは元共有版に合わせたキュレーション済みデータ（name/label/center/bounds）。
+    # OSM bbox再取得は隣接スキー場の混入と形状欠落を招くため、既存データを保持して終了する。
+    pistes_path = ROOT / "pistes.json"
+    if pistes_path.exists():
+        try:
+            existing = json.loads(pistes_path.read_text(encoding="utf-8"))
+            if existing and all(isinstance(v, dict) and v.get("features")
+                                 for v in existing.values()):
+                print("curated pistes.json kept (no refetch)")
+                return 0
+        except Exception:
+            pass
     resorts = json.loads((ROOT / "resorts.json").read_text(encoding="utf-8"))
     pistes_path = ROOT / "pistes.json"
     existing = {}

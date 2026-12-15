@@ -64,10 +64,13 @@
   "summary": "一部滑走可（上部のハンの木コース上部・栂の森のみ）",
   "updatedAt": "2026-12-14",
   "mapOpenCourses": [
-   "Han-no-ki Slope"
+   "Han-no-ki Slope",
+   "Tsuga-no-mori Slope"
   ],
   "mapOpenLifts": [
-   "Eve Gondola"
+   "Eve Gondola",
+   "ハンの木高速ペア",
+   "つが第２ペア"
   ]
  }
 }
