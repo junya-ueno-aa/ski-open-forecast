@@ -122,3 +122,23 @@ svg.map .attrib{font-size:9px;fill:#5f7a8f}
   .chip.open{background:#123a2a}
   svg.map{background:#173f42}
 }
+
+/* ---- インタラクティブ地図（Leaflet） ---- */
+.map{width:100%;height:320px;border-radius:16px;background:var(--surface-alt);z-index:0}
+.map .leaflet-container{font-family:inherit}
+.map-label-wrap{background:none;border:none}
+.map .lbl{display:inline-block;white-space:nowrap;font-weight:600;color:#5f7a8f;
+  text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;pointer-events:none}
+.map .lbl.open{color:#0b7a44}
+.map .lbl.lift{color:#b95d10}
+@media (prefers-color-scheme:dark){
+  .map{background:#173f42}
+  .map .lbl{color:#93aec2;text-shadow:0 0 3px #0a1a28,0 0 3px #0a1a28,0 0 3px #0a1a28}
+  .map .lbl.open{color:#3ecf8e}
+  .map .lbl.lift{color:#f5a65b}
+  .map .leaflet-bar a{background:#1b3042;color:#e2eef6;border-color:#2b455c}
+  .map .leaflet-control-attribution{background:rgba(13,24,34,.7);color:#93aec2}
+  .map .leaflet-control-attribution a{color:#9db4c6}
+}
+
+.bar.zero{opacity:.35}

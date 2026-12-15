@@ -72,93 +72,125 @@ function mapModel(r, pistes) {
     openLiftLabels: uniqueNamed(feats,"lift").filter(([,st])=>st==="open").map(([l])=>l)};
 }
 
-function mapSvg(r, pistes, model) {
-  if (!pistes?.features?.length) return `<div class="map-fallback">地図を表示できませんでした。下のコース・リフト一覧をご覧ください。</div>`;
-  const center = pistes.center;
-  const spanLon = Math.max(pistes.bounds[1][0]-pistes.bounds[0][0], 0.004);
-  const zoom = Math.min(15, Math.max(11,
-    Math.floor(Math.log2((360*360)/(512*spanLon*1.15)))));
-  const W = 360, H = 320, world = 512 * 2**zoom;
-  const merc = lat => Math.log(Math.tan(Math.PI/4 + lat*Math.PI/360));
-  const cx = (center[0]+180)/360*world, cy = (1-merc(center[1])/Math.PI)/2*world;
-  const sx = lon => (lon+180)/360*world - cx + W/2;
-  const sy = lat => (1-merc(lat)/Math.PI)/2*world - cy + H/2;
-  const dark = typeof matchMedia !== "undefined" && matchMedia("(prefers-color-scheme: dark)").matches;
-  // 背景タイル: 元はlight/dark専用スタイル。CARTO basemapsで代替し、darkはティール寄りに色調補正
-  const tiles = [];
-  const tz = zoom, n = 2**tz, tilePx = world/n;
-  const tx0 = Math.floor((cx-W/2)/tilePx), tx1 = Math.floor((cx+W/2)/tilePx);
-  const ty0 = Math.floor((cy-H/2)/tilePx), ty1 = Math.floor((cy+H/2)/tilePx);
-  for (let tx=tx0; tx<=tx1; tx++) for (let ty=ty0; ty<=ty1; ty++) {
-    if (ty<0||ty>=n) continue;
-    const wx=((tx%n)+n)%n;
-    tiles.push(`<image class="tile" href="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${dark?"World_Dark_Gray_Base":"World_Light_Gray_Base"}/MapServer/tile/${tz}/${ty}/${wx}" x="${(tx*tilePx-cx+W/2).toFixed(1)}" y="${(ty*tilePx-cy+H/2).toFixed(1)}" width="${tilePx}" height="${tilePx}"/>`);
+// ---- インタラクティブ地図（Leaflet: ドラッグ/ピンチ/ホイールズーム可） ----
+const pendingMaps = new Map();
+const legendHtml = () => `<div class="legend"><span><i class="lg-open"></i>滑走可</span><span><i class="lg-closed"></i>滑走不可</span><span><i class="lg-unknown"></i>個別状況未確認</span><span><i class="lg-lift"></i>稼働リフト（破線）</span></div>`;
+function mapHtml(r, pistes, model) {
+  if (!pistes?.features?.length) return `<div class="map-fallback">地図を表示できませんでした。下のコース・リフト一覧をご覧ください。</div>${legendHtml()}`;
+  pendingMaps.set(r.id, {r, pistes, model});
+  return `<div class="map" id="map-${esc(r.id)}" role="application" aria-label="${esc(r.name)}コース地図（ドラッグで移動、ピンチ・ホイールで拡大縮小）"></div>${legendHtml()}`;
+}
+const stateWord = f => f.status==="unknown" ? "状況未確認"
+  : f.kind==="lift" ? (f.status==="open"?"稼働中":"運休")
+  : (f.status==="open"?"滑走可":"滑走不可");
+
+function initMap(id) {
+  const entry = pendingMaps.get(id);
+  const el = document.getElementById(`map-${id}`);
+  if (!entry || !el || el.dataset.initialized) return;
+  if (typeof L === "undefined") {
+    el.outerHTML = `<div class="map-fallback">地図を表示できませんでした。下のコース・リフト一覧をご覧ください。</div>`;
+    return;
   }
-  const pathD = p => p.coords.map((pt,i)=>`${i?"L":"M"}${sx(pt[0]).toFixed(1)},${sy(pt[1]).toFixed(1)}`).join("");
-  const stateWord = f => f.status==="unknown" ? "状況未確認"
-    : f.kind==="lift" ? (f.status==="open"?"稼働中":"運休")
-    : (f.status==="open"?"滑走可":"滑走不可");
-  const line = (f, stroke, width, opacity, dash="") =>
-    `<path d="${pathD(f)}" fill="none" stroke="${stroke}" stroke-width="${width.toFixed(2)}" stroke-opacity="${opacity}"${dash} stroke-linecap="round" stroke-linejoin="round"><title>${esc(f.label ?? (f.kind==="lift"?"リフト":"コース"))}：${stateWord(f)}</title></path>`;
-  const L = [];
+  el.dataset.initialized = "1";
+  const {pistes, model} = entry;
+  const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+  const map = L.map(el, {
+    zoomControl: true, dragging: true, scrollWheelZoom: true,
+    touchZoom: true, doubleClickZoom: true, boxZoom: true, keyboard: true,
+    minZoom: 11, maxZoom: 18, zoomSnap: 0.25, attributionControl: true,
+  });
+  el._leafletMap = map; map.attributionControl.setPrefix(false);
+  L.tileLayer(
+    `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${dark?"World_Dark_Gray_Base":"World_Light_Gray_Base"}/MapServer/tile/{z}/{y}/{x}`,
+    {attribution: "© OpenStreetMap contributors © Esri", maxZoom: 18}).addTo(map);
+  if (dark) { // 元共有版のダークティール色調
+    map.createPane("teal"); map.getPane("teal").style.zIndex = 250;
+    map.getPane("teal").style.pointerEvents = "none";
+    L.rectangle([[-85,-180],[85,180]],
+      {pane:"teal", stroke:false, fillColor:"#0e4a4e", fillOpacity:0.52, interactive:false}).addTo(map);
+  }
+  const latlngs = f => f.coords.map(([lon,lat]) => [lat,lon]);
+  const lines = []; // {layer, kind, status}
+  const addLine = (f, opts) => {
+    const layer = L.polyline(latlngs(f), {lineCap:"round", lineJoin:"round", ...opts}).addTo(map);
+    layer.bindTooltip(`${esc(f.label ?? (f.kind==="lift"?"リフト":"コース"))}：${stateWord(f)}`);
+    lines.push({layer, f, role: opts._role});
+    return layer;
+  };
   const openPistes = model.feats.filter(f=>f.kind!=="lift"&&f.status==="open");
   const otherPistes = model.feats.filter(f=>f.kind!=="lift"&&f.status!=="open");
   const openLifts = model.feats.filter(f=>f.kind==="lift"&&f.status==="open");
   const otherLifts = model.feats.filter(f=>f.kind==="lift"&&f.status!=="open");
-  for (const f of openPistes) L.push(line(f, dark?"#06263f":"#ffffff", lerpW(zoom,8,12,16), 0.9));
-  for (const f of otherPistes) L.push(line(f, STATUS_COLOR[f.status], lerpW(zoom,1.8,3,5), 0.55));
-  for (const f of openPistes) L.push(line(f, STATUS_COLOR.open, lerpW(zoom,4.5,7,10), 1));
-  const lw = lerpW(zoom,3,4.5,6), ow = lerpW(zoom,1.2,2,3);
-  for (const f of otherLifts) L.push(line(f, LIFT_OTHER, ow, 0.6, ` stroke-dasharray="${(2*ow).toFixed(1)} ${(1.5*ow).toFixed(1)}"`));
-  for (const f of openLifts) L.push(line(f, LIFT_OPEN, lw, 1, ` stroke-dasharray="${(2*lw).toFixed(1)} ${(1.2*lw).toFixed(1)}"`));
-  // ラベル（線に沿って配置・open優先、衝突したら線上の別位置を試し、それでも駄目なら間引き）
-  const prio = f => f.status==="open" ? (f.kind==="lift"?1:0) : 2;
-  const labeled = model.feats.filter(f=>f.label)
-    .sort((a,b)=>prio(a)-prio(b));
-  const placed = [], labels = [], seen = new Set();
-  const pointAt = (coords, t) => {
-    const seg = [];
-    let total = 0;
-    for (let i=1;i<coords.length;i++){
-      const dx=sx(coords[i][0])-sx(coords[i-1][0]), dy=sy(coords[i][1])-sy(coords[i-1][1]);
-      const len=Math.hypot(dx,dy); seg.push(len); total+=len;
+  for (const f of openPistes) addLine(f, {_role:"halo", color: dark?"#06263f":"#ffffff", opacity:0.9, weight:12});
+  for (const f of otherPistes) addLine(f, {_role:"piste", color:STATUS_COLOR[f.status], opacity:0.55, weight:3});
+  for (const f of openPistes) addLine(f, {_role:"open", color:STATUS_COLOR.open, opacity:1, weight:7});
+  for (const f of otherLifts) addLine(f, {_role:"liftOther", color:LIFT_OTHER, opacity:0.6, weight:2, dashArray:"4 3"});
+  for (const f of openLifts) addLine(f, {_role:"liftOpen", color:LIFT_OPEN, opacity:1, weight:4.5, dashArray:"9 5.4"});
+
+  const applyWeights = () => {
+    const z = map.getZoom();
+    for (const {layer, role} of lines) {
+      if (role==="halo") layer.setStyle({weight: lerpW(z,8,12,16)});
+      else if (role==="piste") layer.setStyle({weight: lerpW(z,1.8,3,5)});
+      else if (role==="open") layer.setStyle({weight: lerpW(z,4.5,7,10)});
+      else if (role==="liftOther") { const w=lerpW(z,1.2,2,3); layer.setStyle({weight:w, dashArray:`${2*w} ${1.5*w}`}); }
+      else if (role==="liftOpen") { const w=lerpW(z,3,4.5,6); layer.setStyle({weight:w, dashArray:`${2*w} ${1.2*w}`}); }
     }
+  };
+
+  // ラベル（線に沿って配置・open優先・衝突時は間引き。移動/ズーム後に再配置）
+  map.createPane("labels"); map.getPane("labels").style.zIndex = 650;
+  map.getPane("labels").style.pointerEvents = "none";
+  const labelLayer = L.layerGroup().addTo(map);
+  const prio = f => f.status==="open" ? (f.kind==="lift"?1:0) : 2;
+  const labeled = model.feats.filter(f=>f.label).sort((a,b)=>prio(a)-prio(b));
+  const pointAt = (f, t) => {
+    const pts = f.coords.map(([lon,lat]) => map.latLngToContainerPoint([lat,lon]));
+    const seg = []; let total = 0;
+    for (let i=1;i<pts.length;i++){ const len=pts[i].distanceTo(pts[i-1]); seg.push(len); total+=len; }
     let d = total*t;
-    for (let i=1;i<coords.length;i++){
-      if (d<=seg[i-1] || i===coords.length-1){
+    for (let i=1;i<pts.length;i++){
+      if (d<=seg[i-1] || i===pts.length-1){
         const u = seg[i-1] ? Math.min(1,d/seg[i-1]) : 0;
-        const x0=sx(coords[i-1][0]), y0=sy(coords[i-1][1]);
-        const x1=sx(coords[i][0]), y1=sy(coords[i][1]);
-        return {x:x0+(x1-x0)*u, y:y0+(y1-y0)*u,
-                ang:Math.atan2(y1-y0,x1-x0)*180/Math.PI};
+        const x=pts[i-1].x+(pts[i].x-pts[i-1].x)*u, y=pts[i-1].y+(pts[i].y-pts[i-1].y)*u;
+        return {x, y, ang:Math.atan2(pts[i].y-pts[i-1].y, pts[i].x-pts[i-1].x)*180/Math.PI};
       }
       d-=seg[i-1];
     }
   };
-  for (const f of labeled) {
-    if (seen.has(f.label)) continue;
-    const fs = f.status==="open"?13:10, w = f.label.length*fs;
-    let done = false;
-    for (const t of [0.5,0.35,0.65,0.2,0.8,0.42,0.58]) {
-      const pt = pointAt(f.coords, t);
-      let ang = pt.ang;
-      if (ang>90) ang-=180; if (ang<-90) ang+=180;
-      const {x,y} = pt;
-      if (x<w/4||x>W-w/4||y<8||y>H-8) continue;
-      const rad = Math.abs(ang)*Math.PI/180;
-      const bw = w*Math.cos(rad)+fs*Math.sin(rad), bh = w*Math.sin(rad)+fs*Math.cos(rad);
-      if (placed.some(q=>Math.abs(q.x-x)<(q.bw+bw)/2+2 && Math.abs(q.y-y)<(q.bh+bh)/2+1)) continue;
-      placed.push({x,y,bw,bh}); seen.add(f.label); done = true;
-      const fill = f.status==="open"
-        ? (f.kind==="lift" ? (dark?"#f5a65b":"#b95d10") : (dark?"#3ecf8e":"#0b7a44"))
-        : (dark?"#93aec2":"#5f7a8f");
-      labels.push(`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" font-size="${fs}" fill="${fill}" text-anchor="middle" dominant-baseline="middle" transform="rotate(${ang.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)})" style="paint-order:stroke" stroke="${dark?"#0a1a28":"#ffffff"}" stroke-width="1.5">${esc(f.label)}</text>`);
-      break;
+  const drawLabels = () => {
+    labelLayer.clearLayers();
+    const size = map.getSize(), placed = [], seen = new Set();
+    for (const f of labeled) {
+      if (seen.has(f.label)) continue;
+      seen.add(f.label);
+      const fs = f.status==="open"?13:10, w = f.label.length*fs;
+      for (const t of [0.5,0.35,0.65,0.2,0.8,0.42,0.58]) {
+        const pt = pointAt(f, t); if (!pt) break;
+        let ang = pt.ang; if (ang>90) ang-=180; if (ang<-90) ang+=180;
+        const {x,y} = pt;
+        if (x<w/4||x>size.x-w/4||y<8||y>size.y-8) continue;
+        const rad = Math.abs(ang)*Math.PI/180;
+        const bw = w*Math.cos(rad)+fs*Math.sin(rad), bh = w*Math.sin(rad)+fs*Math.cos(rad);
+        if (placed.some(q=>Math.abs(q.x-x)<(q.bw+bw)/2+2 && Math.abs(q.y-y)<(q.bh+bh)/2+1)) continue;
+        placed.push({x,y,bw,bh});
+        const cls = f.status==="open" ? (f.kind==="lift"?"lbl lift":"lbl open") : "lbl";
+        const icon = L.divIcon({className:"map-label-wrap", iconSize:[0,0],
+          html:`<span class="${cls}" style="font-size:${fs}px;transform:translate(-50%,-50%) rotate(${ang.toFixed(1)}deg)">${esc(f.label)}</span>`});
+        L.marker(map.containerPointToLatLng([x,y]),
+          {icon, pane:"labels", interactive:false, keyboard:false}).addTo(labelLayer);
+        break;
+      }
     }
-    if (!done) seen.add(f.label);
-  }
-  return `<svg class="map" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="コース地図">${tiles.join("")}${dark?`<rect width="${W}" height="${H}" fill="#0e4a4e" opacity="0.52"/>`:""}${L.join("")}${labels.join("")}<text class="attrib" x="${W-4}" y="${H-4}" text-anchor="end">© OpenStreetMap contributors © Esri</text></svg>
-  <div class="legend"><span><i class="lg-open"></i>滑走可</span><span><i class="lg-closed"></i>滑走不可</span><span><i class="lg-unknown"></i>個別状況未確認</span><span><i class="lg-lift"></i>稼働リフト（破線）</span></div>`;
+  };
+
+  const b = pistes.bounds;
+  map.fitBounds([[b[0][1],b[0][0]],[b[1][1],b[1][0]]], {padding:[12,12]});
+  map.on("zoomend", applyWeights);
+  map.on("moveend zoomend resize", drawLabels);
+  applyWeights(); drawLabels();
+  requestAnimationFrame(() => { map.invalidateSize(); applyWeights(); drawLabels(); });
 }
 
 function bannerHtml(model) {
@@ -194,8 +226,10 @@ async function main() {
     fetchJson("data.json"),
     fetchJson("pistes.json").catch(() => fetchJson("pistes.json")).catch(() => ({})),
   ]);
+  const upd = new Date(data.updatedAt);
+  const wd = WD[new Date(upd.toLocaleString("en-US",{timeZone:"Asia/Tokyo"})).getDay()];
   document.getElementById("title").textContent =
-    `${fmtDate(data.updatedAt).split(" ")[0]} スキー場の雪情報`;
+    `${fmtDate(data.updatedAt).split(" ")[0]}（${wd}）の雪情報`;
   document.getElementById("updated").textContent =
     `${fmtDate(data.updatedAt)} 時点（毎朝自動更新）`;
 
@@ -240,21 +274,25 @@ async function main() {
           <span class="label">7日間降雪予報</span><span class="total">${totals[i]}cm</span>
         </div>
       </div>
-      <div class="forecast">${fc.map(f => {
+      <div class="forecast" aria-hidden="true">${fc.map(f => {
         const d = new Date(f.date + "T00:00:00");
+        const isToday = d.toDateString() === todayStr;
         const cls = ["day", (d.getDay() === 0 || d.getDay() === 6) ? "weekend" : "",
-                     d.toDateString() === todayStr ? "today" : ""].join(" ");
-        return `<div class="${cls}"><div class="cm">${f.snowfallCm}</div>
-          <div class="bar" style="height:${Math.max(2, (f.snowfallCm || 0) / barMax * 64)}px"></div>
-          <div class="date">${d.getMonth()+1}/${d.getDate()}(${WD[d.getDay()]})</div></div>`;
+                     isToday ? "today" : ""].join(" ");
+        const cm = f.snowfallCm || 0;
+        return `<div class="${cls}"><div class="cm">${cm ? cm : "·"}</div>
+          <div class="bar${cm ? "" : " zero"}" style="height:${cm ? Math.max(3, cm / barMax * 56) : 3}px"></div>
+          <div class="date">${isToday ? "今日" : `${d.getMonth()+1}/${d.getDate()}`}<br>(${WD[d.getDay()]})</div></div>`;
       }).join("")}</div>
+      <p class="sr-only">7日間降雪予報: ${fc.map(f => { const d=new Date(f.date+"T00:00:00");
+        return `${d.getMonth()+1}月${d.getDate()}日 ${f.snowfallCm||0}cm`; }).join("、")}</p>
       ${c?.summary ? `<p class="official">${esc(c.summary)}（${esc(c.updatedAt)}確認）</p>` : ""}
       ${r.stale ? `<p class="note"><span class="pill stale">取得失敗・前回データ（${rep.fetchedAt ? fmtDate(rep.fetchedAt) : "時点不明"}）</span></p>` : ""}
       ${r.forecastSource === "open-meteo" ? `<p class="note">降雪予報: 複数モデル中央値（tenki.jpにスキー場ページなし）</p>` : ""}
-      <button class="toggle" aria-expanded="false" aria-label="${esc(r.name)}の詳細を開く" data-name="${esc(r.name)}">コース地図・詳細 ▼</button>
+      <button class="toggle" aria-expanded="false" aria-label="${esc(r.name)}の詳細を開く" data-name="${esc(r.name)}" data-id="${esc(r.id)}">コース地図・詳細 ▼</button>
       <div class="detail" hidden>
         ${bannerHtml(model)}
-        ${mapSvg(r, pistes[r.id], model)}
+        ${mapHtml(r, pistes[r.id], model)}
         ${!(pistes[r.id]?.features ?? []).some(x=>x.kind!=="lift"&&x.label) ? `<p class="noname">このスキー場は地図データにコース名が登録されていないため、コース名の個別表示はできません。</p>` : ""}
         ${chipsHtml(model, "piste", "コース")}
         ${chipsHtml(model, "lift", "リフト")}
@@ -290,6 +328,7 @@ async function main() {
       btn.setAttribute("aria-expanded", String(open));
       btn.setAttribute("aria-label", `${btn.dataset.name}の詳細を${open ? "閉じる" : "開く"}`);
       btn.textContent = open ? "詳細を閉じる ▲" : "コース地図・詳細 ▼";
+      if (open) initMap(btn.dataset.id);
     });
   });
   // 栂池高原のみ初期展開（元共有版と同じ）
