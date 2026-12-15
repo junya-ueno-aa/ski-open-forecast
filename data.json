@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T19:02:29+09:00",
+ "updatedAt": "2026-12-15T19:18:14+09:00",
  "resorts": [
   {
    "id": "tsugaike",
@@ -67,7 +67,7 @@
     "depthCm": 121,
     "past24Cm": 0,
     "seasonText": "2026年12月上旬～2027年5月5日",
-    "fetchedAt": "2026-12-15T19:02:29+09:00"
+    "fetchedAt": "2026-12-15T19:18:14+09:00"
    },
    "stale": false,
    "modelForecast": {
@@ -239,9 +239,9 @@
     "status": "オープン前",
     "snowQuality": null,
     "depthCm": null,
-    "past24Cm": 1,
+    "past24Cm": 0,
     "seasonText": "2026年12月12日～2027年3月28日",
-    "fetchedAt": "2026-12-15T19:02:29+09:00"
+    "fetchedAt": "2026-12-15T19:18:14+09:00"
    },
    "stale": false,
    "modelForecast": {
@@ -406,7 +406,7 @@
     "depthCm": null,
     "past24Cm": 0,
     "seasonText": "2026年12月15日～2027年3月25日",
-    "fetchedAt": "2026-12-15T19:02:29+09:00"
+    "fetchedAt": "2026-12-15T19:18:14+09:00"
    },
    "stale": false,
    "modelForecast": {
@@ -571,7 +571,7 @@
     "depthCm": 30,
     "past24Cm": 0,
     "seasonText": "2026年11月下旬～2027年3月31日",
-    "fetchedAt": "2026-12-15T19:02:29+09:00"
+    "fetchedAt": "2026-12-15T19:18:14+09:00"
    },
    "stale": false,
    "modelForecast": {
@@ -734,7 +734,7 @@
     "depthCm": null,
     "past24Cm": 0,
     "seasonText": "2026年12月12日～2027年3月28日",
-    "fetchedAt": "2026-12-15T19:02:29+09:00"
+    "fetchedAt": "2026-12-15T19:18:14+09:00"
    },
    "stale": false,
    "modelForecast": {
@@ -899,7 +899,7 @@
     "depthCm": null,
     "past24Cm": 0,
     "seasonText": "2026年12月25日～2027年3月22日",
-    "fetchedAt": "2026-12-15T19:02:29+09:00"
+    "fetchedAt": "2026-12-15T19:18:14+09:00"
    },
    "stale": false,
    "modelForecast": {
@@ -1085,7 +1085,7 @@
       "models": 4
      }
     ],
-    "fetchedAt": "2026-12-15T19:02:29+09:00"
+    "fetchedAt": "2026-12-15T19:18:14+09:00"
    },
    "stale": false,
    "modelForecast": {
@@ -1250,7 +1250,7 @@
     "depthCm": null,
     "past24Cm": 0,
     "seasonText": "2026年12月19日～2027年3月22日",
-    "fetchedAt": "2026-12-15T19:02:29+09:00"
+    "fetchedAt": "2026-12-15T19:18:14+09:00"
    },
    "stale": false,
    "modelForecast": {
