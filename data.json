@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:19:32+09:00",
+ "updatedAt": "2026-12-23T11:16:50+09:00",
  "resorts": [
   {
    "id": "tsugaike",
@@ -13,80 +13,70 @@
    "report": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "晴",
-      "high": 1,
-      "low": -9,
-      "snowfallCm": 0
-     },
-     {
       "date": "2026-12-23",
       "weather": "晴のち曇",
-      "high": 3,
-      "low": -6,
-      "snowfallCm": 0
+      "high": 4,
+      "low": -8,
+      "snowfallCm": 3
      },
      {
       "date": "2026-12-24",
-      "weather": "曇",
-      "high": 3,
+      "weather": "雪のち曇",
+      "high": 2,
       "low": -3,
-      "snowfallCm": 1
+      "snowfallCm": 4
      },
      {
       "date": "2026-12-25",
       "weather": "雪",
-      "high": 2,
+      "high": 1,
       "low": -3,
-      "snowfallCm": 17
+      "snowfallCm": 25
      },
      {
       "date": "2026-12-26",
       "weather": "雪",
       "high": -2,
-      "low": -10,
-      "snowfallCm": 56
+      "low": -14,
+      "snowfallCm": 43
      },
      {
       "date": "2026-12-27",
-      "weather": "雪時々止む",
-      "high": -6,
-      "low": -13,
-      "snowfallCm": 15
+      "weather": "雪",
+      "high": -7,
+      "low": -15,
+      "snowfallCm": 10
      },
      {
       "date": "2026-12-28",
       "weather": "雪",
       "high": -3,
-      "low": -10,
-      "snowfallCm": 28
+      "low": -9,
+      "snowfallCm": 24
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "雪",
+      "high": -3,
+      "low": -7,
+      "snowfallCm": 53
      }
     ],
     "status": "一部滑走可",
     "snowQuality": "粉雪",
-    "depthCm": 120,
+    "depthCm": 115,
     "past24Cm": 0,
     "seasonText": "2026年12月上旬～2027年5月5日",
-    "fetchedAt": "2026-12-22T12:19:32+09:00"
+    "fetchedAt": "2026-12-23T11:16:50+09:00"
    },
    "stale": false,
    "modelForecast": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "曇",
-      "high": 3,
-      "low": -9,
-      "snowfallCm": 0,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
-      "models": 4
-     },
-     {
       "date": "2026-12-23",
-      "weather": "霧雨",
-      "high": 4,
-      "low": -7,
+      "weather": "雨",
+      "high": 5,
+      "low": -6,
       "snowfallCm": 0,
       "snowfallMinCm": 0,
       "snowfallMaxCm": 0,
@@ -94,42 +84,42 @@
      },
      {
       "date": "2026-12-24",
-      "weather": "霧雨",
-      "high": 6,
+      "weather": "雨",
+      "high": 5,
       "low": -2,
-      "snowfallCm": 0,
+      "snowfallCm": 2,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 7,
+      "snowfallMaxCm": 16,
       "models": 4
      },
      {
       "date": "2026-12-25",
       "weather": "雪",
-      "high": 2,
-      "low": -3,
-      "snowfallCm": 9,
-      "snowfallMinCm": 1,
-      "snowfallMaxCm": 16,
+      "high": 1,
+      "low": -2,
+      "snowfallCm": 17,
+      "snowfallMinCm": 8,
+      "snowfallMaxCm": 32,
       "models": 4
      },
      {
       "date": "2026-12-26",
       "weather": "雪",
       "high": -1,
-      "low": -9,
+      "low": -12,
       "snowfallCm": 11,
-      "snowfallMinCm": 6,
-      "snowfallMaxCm": 57,
+      "snowfallMinCm": 5,
+      "snowfallMaxCm": 68,
       "models": 4
      },
      {
       "date": "2026-12-27",
       "weather": "雪",
-      "high": -5,
-      "low": -12,
+      "high": -6,
+      "low": -13,
       "snowfallCm": 5,
-      "snowfallMinCm": 2,
-      "snowfallMaxCm": 13,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 9,
       "models": 4
      },
      {
@@ -137,9 +127,19 @@
       "weather": "雪",
       "high": -2,
       "low": -10,
-      "snowfallCm": 6,
+      "snowfallCm": 7,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 31,
+      "snowfallMaxCm": 27,
+      "models": 4
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "雪",
+      "high": -2,
+      "low": -7,
+      "snowfallCm": 18,
+      "snowfallMinCm": 5,
+      "snowfallMaxCm": 29,
       "models": 4
      }
     ],
@@ -187,17 +187,10 @@
    "report": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "晴",
-      "high": 0,
-      "low": -11,
-      "snowfallCm": 0
-     },
-     {
       "date": "2026-12-23",
       "weather": "晴のち曇",
-      "high": 2,
-      "low": -7,
+      "high": 3,
+      "low": -8,
       "snowfallCm": 1
      },
      {
@@ -205,34 +198,41 @@
       "weather": "雪のち晴",
       "high": 2,
       "low": -4,
-      "snowfallCm": 5
+      "snowfallCm": 6
      },
      {
       "date": "2026-12-25",
-      "weather": "曇のち雪",
+      "weather": "雪",
       "high": 1,
       "low": -4,
-      "snowfallCm": 3
+      "snowfallCm": 14
      },
      {
       "date": "2026-12-26",
-      "weather": "曇のち雪",
-      "high": -2,
-      "low": -14,
-      "snowfallCm": 5
+      "weather": "曇時々雪",
+      "high": -1,
+      "low": -16,
+      "snowfallCm": 1
      },
      {
       "date": "2026-12-27",
       "weather": "晴一時雪",
-      "high": -7,
-      "low": -15,
-      "snowfallCm": 2
+      "high": -8,
+      "low": -17,
+      "snowfallCm": 1
      },
      {
       "date": "2026-12-28",
       "weather": "晴",
       "high": -5,
-      "low": -14,
+      "low": -13,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "曇",
+      "high": -4,
+      "low": -8,
       "snowfallCm": 0
      }
     ],
@@ -241,79 +241,79 @@
     "depthCm": null,
     "past24Cm": 0,
     "seasonText": "2026年12月12日～2027年3月28日",
-    "fetchedAt": "2026-12-22T12:19:32+09:00"
+    "fetchedAt": "2026-12-23T11:16:50+09:00"
    },
    "stale": false,
    "modelForecast": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "曇時々晴",
-      "high": 1,
-      "low": -8,
-      "snowfallCm": 0,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
-      "models": 4
-     },
-     {
       "date": "2026-12-23",
       "weather": "霧雨",
-      "high": 3,
-      "low": -6,
-      "snowfallCm": 0,
+      "high": 4,
+      "low": -5,
+      "snowfallCm": 1,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
+      "snowfallMaxCm": 2,
       "models": 4
      },
      {
       "date": "2026-12-24",
       "weather": "雪",
       "high": 3,
-      "low": -5,
-      "snowfallCm": 3,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 20,
+      "low": -4,
+      "snowfallCm": 7,
+      "snowfallMinCm": 4,
+      "snowfallMaxCm": 15,
       "models": 4
      },
      {
       "date": "2026-12-25",
-      "weather": "霧雨",
+      "weather": "雨",
       "high": 1,
-      "low": -5,
-      "snowfallCm": 6,
-      "snowfallMinCm": 1,
-      "snowfallMaxCm": 13,
+      "low": -4,
+      "snowfallCm": 16,
+      "snowfallMinCm": 9,
+      "snowfallMaxCm": 21,
       "models": 4
      },
      {
       "date": "2026-12-26",
       "weather": "雪",
       "high": -2,
-      "low": -11,
-      "snowfallCm": 5,
-      "snowfallMinCm": 4,
-      "snowfallMaxCm": 9,
+      "low": -14,
+      "snowfallCm": 8,
+      "snowfallMinCm": 6,
+      "snowfallMaxCm": 10,
       "models": 4
      },
      {
       "date": "2026-12-27",
       "weather": "雪",
       "high": -7,
-      "low": -14,
-      "snowfallCm": 2,
+      "low": -15,
+      "snowfallCm": 1,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 9,
+      "snowfallMaxCm": 3,
       "models": 4
      },
      {
       "date": "2026-12-28",
       "weather": "雪",
       "high": -4,
-      "low": -12,
+      "low": -11,
       "snowfallCm": 0,
       "snowfallMinCm": 0,
       "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "雪",
+      "high": -3,
+      "low": -8,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 1,
       "models": 4
      }
     ],
@@ -352,130 +352,130 @@
    "report": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "晴",
-      "high": 1,
-      "low": -12,
-      "snowfallCm": 0
-     },
-     {
       "date": "2026-12-23",
-      "weather": "晴",
+      "weather": "晴のち曇",
       "high": 4,
-      "low": -6,
+      "low": -7,
       "snowfallCm": 1
      },
      {
       "date": "2026-12-24",
       "weather": "雪のち晴",
-      "high": 4,
+      "high": 3,
       "low": -3,
       "snowfallCm": 7
      },
      {
       "date": "2026-12-25",
-      "weather": "曇のち雪",
+      "weather": "雪",
       "high": 1,
-      "low": -2,
-      "snowfallCm": 4
+      "low": -3,
+      "snowfallCm": 17
      },
      {
       "date": "2026-12-26",
-      "weather": "曇のち雪",
-      "high": -2,
-      "low": -13,
-      "snowfallCm": 6
+      "weather": "曇時々雪",
+      "high": -1,
+      "low": -15,
+      "snowfallCm": 1
      },
      {
       "date": "2026-12-27",
-      "weather": "晴時々雪",
-      "high": -7,
-      "low": -14,
-      "snowfallCm": 2
+      "weather": "晴一時雪",
+      "high": -8,
+      "low": -16,
+      "snowfallCm": 0
      },
      {
       "date": "2026-12-28",
       "weather": "晴",
       "high": -4,
-      "low": -14,
+      "low": -13,
       "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "晴一時雪",
+      "high": -2,
+      "low": -9,
+      "snowfallCm": 1
      }
     ],
-    "status": "オープン前",
-    "snowQuality": null,
-    "depthCm": null,
+    "status": "一部滑走可",
+    "snowQuality": "人工雪",
+    "depthCm": 30,
     "past24Cm": 0,
     "seasonText": "2026年12月15日～2027年3月25日",
-    "fetchedAt": "2026-12-22T12:19:32+09:00"
+    "fetchedAt": "2026-12-23T11:16:50+09:00"
    },
    "stale": false,
    "modelForecast": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "曇時々晴",
-      "high": 1,
-      "low": -11,
-      "snowfallCm": 0,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
-      "models": 4
-     },
-     {
       "date": "2026-12-23",
       "weather": "霧雨",
       "high": 5,
-      "low": -7,
+      "low": -6,
       "snowfallCm": 0,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
+      "snowfallMaxCm": 1,
       "models": 4
      },
      {
       "date": "2026-12-24",
       "weather": "雨",
-      "high": 3,
-      "low": -5,
-      "snowfallCm": 2,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 21,
+      "high": 4,
+      "low": -4,
+      "snowfallCm": 6,
+      "snowfallMinCm": 2,
+      "snowfallMaxCm": 14,
       "models": 4
      },
      {
       "date": "2026-12-25",
-      "weather": "霧雨",
-      "high": 3,
-      "low": -4,
-      "snowfallCm": 3,
-      "snowfallMinCm": 1,
-      "snowfallMaxCm": 13,
+      "weather": "雨",
+      "high": 2,
+      "low": -3,
+      "snowfallCm": 15,
+      "snowfallMinCm": 5,
+      "snowfallMaxCm": 21,
       "models": 4
      },
      {
       "date": "2026-12-26",
       "weather": "雪",
       "high": -1,
-      "low": -10,
-      "snowfallCm": 3,
-      "snowfallMinCm": 2,
-      "snowfallMaxCm": 8,
+      "low": -12,
+      "snowfallCm": 4,
+      "snowfallMinCm": 3,
+      "snowfallMaxCm": 6,
       "models": 4
      },
      {
       "date": "2026-12-27",
       "weather": "雪",
       "high": -6,
-      "low": -13,
-      "snowfallCm": 1,
+      "low": -15,
+      "snowfallCm": 0,
       "snowfallMinCm": 0,
       "snowfallMaxCm": 3,
       "models": 4
      },
      {
       "date": "2026-12-28",
-      "weather": "雪",
+      "weather": "曇",
       "high": -3,
       "low": -11,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "霧雨",
+      "high": -2,
+      "low": -8,
       "snowfallCm": 0,
       "snowfallMinCm": 0,
       "snowfallMaxCm": 0,
@@ -493,8 +493,7 @@
    },
    "officialSnippet": [
     "オープンは再延期となり、12月23日（水）前後を目指して準備を進めております。",
-    "25-26シーズン営業終了しました",
-    "オープン再延期のお知らせ"
+    "スキー場内およびスキー場手前より一部積雪（凍結箇所）あり"
    ],
    "course": {
     "officialNote": null,
@@ -517,53 +516,53 @@
    "report": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "晴",
-      "high": 3,
-      "low": -18,
-      "snowfallCm": 0
-     },
-     {
       "date": "2026-12-23",
-      "weather": "晴",
-      "high": 5,
-      "low": -8,
-      "snowfallCm": 0
+      "weather": "晴のち曇",
+      "high": 6,
+      "low": -11,
+      "snowfallCm": 1
      },
      {
       "date": "2026-12-24",
       "weather": "晴一時雪",
-      "high": 4,
+      "high": 3,
+      "low": -3,
+      "snowfallCm": 4
+     },
+     {
+      "date": "2026-12-25",
+      "weather": "雪時々止む",
+      "high": 2,
       "low": -3,
       "snowfallCm": 1
      },
      {
-      "date": "2026-12-25",
-      "weather": "曇一時雪",
-      "high": 4,
-      "low": -4,
-      "snowfallCm": 0
-     },
-     {
       "date": "2026-12-26",
       "weather": "雪",
-      "high": 1,
-      "low": -8,
-      "snowfallCm": 13
+      "high": -1,
+      "low": -10,
+      "snowfallCm": 2
      },
      {
       "date": "2026-12-27",
       "weather": "曇一時雪",
       "high": -5,
-      "low": -10,
-      "snowfallCm": 1
+      "low": -12,
+      "snowfallCm": 0
      },
      {
       "date": "2026-12-28",
-      "weather": "晴のち曇",
-      "high": -2,
-      "low": -10,
+      "weather": "晴のち雪",
+      "high": -1,
+      "low": -12,
       "snowfallCm": 1
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "曇のち雪",
+      "high": -1,
+      "low": -6,
+      "snowfallCm": 2
      }
     ],
     "status": "一部滑走可",
@@ -571,7 +570,7 @@
     "depthCm": 30,
     "past24Cm": 0,
     "seasonText": "2026年11月下旬～2027年3月31日",
-    "fetchedAt": "2026-12-22T12:19:32+09:00"
+    "fetchedAt": "2026-12-23T11:16:50+09:00"
    },
    "stale": false,
    "modelForecast": {
@@ -657,6 +656,7 @@
     "elevM": 1400
    },
    "officialSnippet": [
+    "【営業情報】★滑走エリア拡大★",
     "菅平高原スノーリゾートは、例年11月下旬から4月中旬まで滑れるスキー場です。2026-27シーズンは、11月28日（土）にオープン！4月中旬までの営業を予定しています。",
     "この記事では、営業期間と営業時間、長く滑れる理由、「初滑り・ハイシーズン・春スキー」の時期ごとの料金と楽しみ方をまとめました。"
    ],
@@ -681,52 +681,52 @@
    "report": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "晴",
-      "high": 0,
-      "low": -10,
-      "snowfallCm": 0
-     },
-     {
       "date": "2026-12-23",
       "weather": "晴のち曇",
-      "high": 2,
-      "low": -7,
-      "snowfallCm": 1
+      "high": 3,
+      "low": -8,
+      "snowfallCm": 2
      },
      {
       "date": "2026-12-24",
       "weather": "雪のち晴",
       "high": 2,
-      "low": -5,
-      "snowfallCm": 5
-     },
-     {
-      "date": "2026-12-25",
-      "weather": "曇時々雪",
-      "high": 1,
       "low": -4,
-      "snowfallCm": 4
-     },
-     {
-      "date": "2026-12-26",
-      "weather": "雪",
-      "high": -1,
-      "low": -13,
       "snowfallCm": 7
      },
      {
+      "date": "2026-12-25",
+      "weather": "雪時々止む",
+      "high": 1,
+      "low": -4,
+      "snowfallCm": 16
+     },
+     {
+      "date": "2026-12-26",
+      "weather": "雪時々止む",
+      "high": 0,
+      "low": -16,
+      "snowfallCm": 1
+     },
+     {
       "date": "2026-12-27",
-      "weather": "曇時々晴",
-      "high": -7,
-      "low": -14,
+      "weather": "晴時々雪",
+      "high": -8,
+      "low": -16,
       "snowfallCm": 1
      },
      {
       "date": "2026-12-28",
       "weather": "晴",
+      "high": -5,
+      "low": -12,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "曇",
       "high": -4,
-      "low": -13,
+      "low": -8,
       "snowfallCm": 0
      }
     ],
@@ -735,79 +735,79 @@
     "depthCm": null,
     "past24Cm": 0,
     "seasonText": "2026年12月12日～2027年3月28日",
-    "fetchedAt": "2026-12-22T12:19:32+09:00"
+    "fetchedAt": "2026-12-23T11:16:50+09:00"
    },
    "stale": false,
    "modelForecast": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "曇時々晴",
-      "high": 1,
-      "low": -9,
-      "snowfallCm": 0,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
-      "models": 4
-     },
-     {
       "date": "2026-12-23",
       "weather": "雪",
-      "high": 4,
+      "high": 5,
       "low": -6,
       "snowfallCm": 0,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
+      "snowfallMaxCm": 2,
       "models": 4
      },
      {
       "date": "2026-12-24",
       "weather": "雪",
-      "high": 3,
-      "low": -4,
-      "snowfallCm": 1,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 19,
+      "high": 4,
+      "low": -3,
+      "snowfallCm": 6,
+      "snowfallMinCm": 3,
+      "snowfallMaxCm": 14,
       "models": 4
      },
      {
       "date": "2026-12-25",
-      "weather": "霧雨",
+      "weather": "雪",
       "high": 2,
       "low": -4,
-      "snowfallCm": 4,
-      "snowfallMinCm": 1,
-      "snowfallMaxCm": 12,
+      "snowfallCm": 12,
+      "snowfallMinCm": 4,
+      "snowfallMaxCm": 21,
       "models": 4
      },
      {
       "date": "2026-12-26",
       "weather": "雪",
       "high": -1,
-      "low": -10,
-      "snowfallCm": 6,
-      "snowfallMinCm": 4,
-      "snowfallMaxCm": 9,
+      "low": -12,
+      "snowfallCm": 8,
+      "snowfallMinCm": 6,
+      "snowfallMaxCm": 10,
       "models": 4
      },
      {
       "date": "2026-12-27",
       "weather": "雪",
       "high": -6,
-      "low": -13,
-      "snowfallCm": 2,
+      "low": -14,
+      "snowfallCm": 1,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 8,
+      "snowfallMaxCm": 3,
       "models": 4
      },
      {
       "date": "2026-12-28",
       "weather": "雪",
       "high": -3,
-      "low": -12,
+      "low": -11,
       "snowfallCm": 0,
       "snowfallMinCm": 0,
       "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "雪",
+      "high": -2,
+      "low": -7,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 1,
       "models": 4
      }
     ],
@@ -846,53 +846,53 @@
    "report": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "晴",
-      "high": 2,
-      "low": -11,
-      "snowfallCm": 0
-     },
-     {
       "date": "2026-12-23",
-      "weather": "晴",
+      "weather": "晴のち曇",
       "high": 4,
-      "low": -8,
-      "snowfallCm": 0
+      "low": -7,
+      "snowfallCm": 1
      },
      {
       "date": "2026-12-24",
-      "weather": "雪のち曇",
-      "high": 3,
+      "weather": "雪時々止む",
+      "high": 2,
       "low": -4,
-      "snowfallCm": 1
+      "snowfallCm": 6
      },
      {
       "date": "2026-12-25",
-      "weather": "曇",
+      "weather": "雪時々止む",
       "high": 1,
       "low": -4,
-      "snowfallCm": 1
+      "snowfallCm": 12
      },
      {
       "date": "2026-12-26",
       "weather": "雪",
       "high": -2,
-      "low": -11,
-      "snowfallCm": 7
+      "low": -13,
+      "snowfallCm": 10
      },
      {
       "date": "2026-12-27",
-      "weather": "曇",
+      "weather": "曇のち晴",
       "high": -7,
-      "low": -12,
+      "low": -16,
       "snowfallCm": 0
      },
      {
       "date": "2026-12-28",
-      "weather": "晴",
+      "weather": "晴のち曇",
       "high": -2,
-      "low": -14,
-      "snowfallCm": 1
+      "low": -15,
+      "snowfallCm": 0
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "雪",
+      "high": -2,
+      "low": -9,
+      "snowfallCm": 11
      }
     ],
     "status": "オープン前",
@@ -900,24 +900,14 @@
     "depthCm": null,
     "past24Cm": 0,
     "seasonText": "2026年12月25日～2027年3月22日",
-    "fetchedAt": "2026-12-22T12:19:32+09:00"
+    "fetchedAt": "2026-12-23T11:16:50+09:00"
    },
    "stale": false,
    "modelForecast": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "曇",
-      "high": 1,
-      "low": -9,
-      "snowfallCm": 0,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
-      "models": 4
-     },
-     {
       "date": "2026-12-23",
-      "weather": "曇",
+      "weather": "雪",
       "high": 4,
       "low": -7,
       "snowfallCm": 0,
@@ -932,37 +922,37 @@
       "low": -4,
       "snowfallCm": 0,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 11,
+      "snowfallMaxCm": 10,
       "models": 4
      },
      {
       "date": "2026-12-25",
-      "weather": "霧雨",
-      "high": 1,
-      "low": -4,
-      "snowfallCm": 3,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 11,
+      "weather": "雪",
+      "high": -2,
+      "low": -5,
+      "snowfallCm": 11,
+      "snowfallMinCm": 3,
+      "snowfallMaxCm": 16,
       "models": 4
      },
      {
       "date": "2026-12-26",
       "weather": "雪",
       "high": -2,
-      "low": -11,
+      "low": -12,
       "snowfallCm": 10,
-      "snowfallMinCm": 3,
-      "snowfallMaxCm": 21,
+      "snowfallMinCm": 4,
+      "snowfallMaxCm": 29,
       "models": 4
      },
      {
       "date": "2026-12-27",
       "weather": "雪",
-      "high": -6,
-      "low": -12,
-      "snowfallCm": 2,
+      "high": -7,
+      "low": -13,
+      "snowfallCm": 1,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 16,
+      "snowfallMaxCm": 3,
       "models": 4
      },
      {
@@ -972,7 +962,17 @@
       "low": -12,
       "snowfallCm": 0,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 8,
+      "snowfallMaxCm": 2,
+      "models": 4
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "雪",
+      "high": -3,
+      "low": -9,
+      "snowfallCm": 4,
+      "snowfallMinCm": 1,
+      "snowfallMaxCm": 25,
       "models": 4
      }
     ],
@@ -986,9 +986,9 @@
     "elevM": 1500
    },
    "officialSnippet": [
-    "有料休憩ルームをリニューアルオープン！",
-    "オープン日のお知らせ",
-    "コースマップ・リフト運行状況はこちら"
+    "オープン延期のお知らせ",
+    "現時点で積雪不足によりゲレンデの安全面を考慮し、当初予定しておりました12月25日（金）の営業開始日を延期させていただきます。",
+    "有料休憩ルームをリニューアルオープン！"
    ],
    "course": {
     "officialNote": "営業期間は2026年12月25日〜2027年3月22日予定（積雪状況により変更の場合あり）",
@@ -1016,19 +1016,9 @@
     "seasonText": "土日祝日・冬休みのみ営業（2026年12月19日～2027年3月22日予定）",
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "曇",
-      "high": 5,
-      "low": -5,
-      "snowfallCm": 0,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
-      "models": 4
-     },
-     {
       "date": "2026-12-23",
-      "weather": "曇",
-      "high": 7,
+      "weather": "雪",
+      "high": 8,
       "low": -3,
       "snowfallCm": 0,
       "snowfallMinCm": 0,
@@ -1040,19 +1030,19 @@
       "weather": "雪",
       "high": 4,
       "low": -1,
-      "snowfallCm": 3,
+      "snowfallCm": 2,
       "snowfallMinCm": 0,
       "snowfallMaxCm": 8,
       "models": 4
      },
      {
       "date": "2026-12-25",
-      "weather": "霧雨",
-      "high": 6,
+      "weather": "雪",
+      "high": 4,
       "low": -1,
-      "snowfallCm": 0,
+      "snowfallCm": 5,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 1,
+      "snowfallMaxCm": 6,
       "models": 4
      },
      {
@@ -1061,18 +1051,18 @@
       "high": 2,
       "low": -10,
       "snowfallCm": 12,
-      "snowfallMinCm": 10,
-      "snowfallMaxCm": 32,
+      "snowfallMinCm": 12,
+      "snowfallMaxCm": 52,
       "models": 4
      },
      {
       "date": "2026-12-27",
       "weather": "雪",
-      "high": -3,
-      "low": -14,
-      "snowfallCm": 2,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 9,
+      "high": -5,
+      "low": -13,
+      "snowfallCm": 5,
+      "snowfallMinCm": 2,
+      "snowfallMaxCm": 8,
       "models": 4
      },
      {
@@ -1082,29 +1072,29 @@
       "low": -10,
       "snowfallCm": 1,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 1,
+      "snowfallMaxCm": 3,
+      "models": 4
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "雪",
+      "high": 1,
+      "low": -6,
+      "snowfallCm": 6,
+      "snowfallMinCm": 3,
+      "snowfallMaxCm": 32,
       "models": 4
      }
     ],
-    "fetchedAt": "2026-12-22T12:19:32+09:00"
+    "fetchedAt": "2026-12-23T11:16:50+09:00"
    },
    "stale": false,
    "modelForecast": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "曇",
-      "high": 5,
-      "low": -5,
-      "snowfallCm": 0,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
-      "models": 4
-     },
-     {
       "date": "2026-12-23",
-      "weather": "曇",
-      "high": 7,
+      "weather": "雪",
+      "high": 8,
       "low": -3,
       "snowfallCm": 0,
       "snowfallMinCm": 0,
@@ -1116,19 +1106,19 @@
       "weather": "雪",
       "high": 4,
       "low": -1,
-      "snowfallCm": 3,
+      "snowfallCm": 2,
       "snowfallMinCm": 0,
       "snowfallMaxCm": 8,
       "models": 4
      },
      {
       "date": "2026-12-25",
-      "weather": "霧雨",
-      "high": 6,
+      "weather": "雪",
+      "high": 4,
       "low": -1,
-      "snowfallCm": 0,
+      "snowfallCm": 5,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 1,
+      "snowfallMaxCm": 6,
       "models": 4
      },
      {
@@ -1137,18 +1127,18 @@
       "high": 2,
       "low": -10,
       "snowfallCm": 12,
-      "snowfallMinCm": 10,
-      "snowfallMaxCm": 32,
+      "snowfallMinCm": 12,
+      "snowfallMaxCm": 52,
       "models": 4
      },
      {
       "date": "2026-12-27",
       "weather": "雪",
-      "high": -3,
-      "low": -14,
-      "snowfallCm": 2,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 9,
+      "high": -5,
+      "low": -13,
+      "snowfallCm": 5,
+      "snowfallMinCm": 2,
+      "snowfallMaxCm": 8,
       "models": 4
      },
      {
@@ -1158,7 +1148,17 @@
       "low": -10,
       "snowfallCm": 1,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 1,
+      "snowfallMaxCm": 3,
+      "models": 4
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "雪",
+      "high": 1,
+      "low": -6,
+      "snowfallCm": 6,
+      "snowfallMinCm": 3,
+      "snowfallMaxCm": 32,
       "models": 4
      }
     ],
@@ -1197,133 +1197,133 @@
    "report": {
     "forecast": [
      {
-      "date": "2026-12-22",
-      "weather": "晴",
-      "high": 3,
-      "low": -9,
-      "snowfallCm": 0
-     },
-     {
       "date": "2026-12-23",
-      "weather": "晴",
+      "weather": "晴のち曇",
       "high": 6,
-      "low": -5,
-      "snowfallCm": 0
-     },
-     {
-      "date": "2026-12-24",
-      "weather": "曇一時雪",
-      "high": 4,
-      "low": -1,
-      "snowfallCm": 0
-     },
-     {
-      "date": "2026-12-25",
-      "weather": "曇のち雪",
-      "high": 5,
-      "low": -2,
-      "snowfallCm": 1
-     },
-     {
-      "date": "2026-12-26",
-      "weather": "雪",
-      "high": 0,
       "low": -7,
-      "snowfallCm": 18
-     },
-     {
-      "date": "2026-12-27",
-      "weather": "曇のち雪",
-      "high": -4,
-      "low": -8,
-      "snowfallCm": 1
-     },
-     {
-      "date": "2026-12-28",
-      "weather": "晴のち雪",
-      "high": 0,
-      "low": -10,
-      "snowfallCm": 3
-     }
-    ],
-    "status": "オープン前",
-    "snowQuality": null,
-    "depthCm": null,
-    "past24Cm": 1,
-    "seasonText": "2026年12月19日～2027年3月22日",
-    "fetchedAt": "2026-12-22T12:19:32+09:00"
-   },
-   "stale": false,
-   "modelForecast": {
-    "forecast": [
-     {
-      "date": "2026-12-22",
-      "weather": "曇",
-      "high": 5,
-      "low": -8,
-      "snowfallCm": 0,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
-      "models": 4
-     },
-     {
-      "date": "2026-12-23",
-      "weather": "曇",
-      "high": 7,
-      "low": -5,
-      "snowfallCm": 0,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 0,
-      "models": 4
+      "snowfallCm": 0
      },
      {
       "date": "2026-12-24",
-      "weather": "雪",
-      "high": 4,
+      "weather": "雪か雨",
+      "high": 3,
       "low": -1,
-      "snowfallCm": 1,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 5,
-      "models": 4
+      "snowfallCm": 2
      },
      {
       "date": "2026-12-25",
-      "weather": "霧雨",
-      "high": 5,
+      "weather": "雪時々止む",
+      "high": 3,
       "low": -2,
-      "snowfallCm": 0,
-      "snowfallMinCm": 0,
-      "snowfallMaxCm": 3,
-      "models": 4
+      "snowfallCm": 2
      },
      {
       "date": "2026-12-26",
       "weather": "雪",
       "high": 1,
       "low": -9,
-      "snowfallCm": 10,
-      "snowfallMinCm": 10,
-      "snowfallMaxCm": 18,
+      "snowfallCm": 18
+     },
+     {
+      "date": "2026-12-27",
+      "weather": "晴時々雪",
+      "high": -4,
+      "low": -12,
+      "snowfallCm": 1
+     },
+     {
+      "date": "2026-12-28",
+      "weather": "晴のち雪",
+      "high": 1,
+      "low": -12,
+      "snowfallCm": 6
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "雪",
+      "high": -1,
+      "low": -5,
+      "snowfallCm": 32
+     }
+    ],
+    "status": "オープン前",
+    "snowQuality": null,
+    "depthCm": null,
+    "past24Cm": 0,
+    "seasonText": "2026年12月19日～2027年3月22日",
+    "fetchedAt": "2026-12-23T11:16:50+09:00"
+   },
+   "stale": false,
+   "modelForecast": {
+    "forecast": [
+     {
+      "date": "2026-12-23",
+      "weather": "雪",
+      "high": 7,
+      "low": -6,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 0,
+      "models": 4
+     },
+     {
+      "date": "2026-12-24",
+      "weather": "雨",
+      "high": 4,
+      "low": -1,
+      "snowfallCm": 0,
+      "snowfallMinCm": 0,
+      "snowfallMaxCm": 8,
+      "models": 4
+     },
+     {
+      "date": "2026-12-25",
+      "weather": "霧雨",
+      "high": 3,
+      "low": -2,
+      "snowfallCm": 6,
+      "snowfallMinCm": 1,
+      "snowfallMaxCm": 8,
+      "models": 4
+     },
+     {
+      "date": "2026-12-26",
+      "weather": "雪",
+      "high": 1,
+      "low": -11,
+      "snowfallCm": 12,
+      "snowfallMinCm": 9,
+      "snowfallMaxCm": 29,
       "models": 4
      },
      {
       "date": "2026-12-27",
       "weather": "雪",
-      "high": -3,
-      "low": -14,
+      "high": -4,
+      "low": -15,
       "snowfallCm": 2,
       "snowfallMinCm": 1,
-      "snowfallMaxCm": 5,
+      "snowfallMaxCm": 6,
       "models": 4
      },
      {
       "date": "2026-12-28",
       "weather": "雪",
       "high": 2,
-      "low": -11,
-      "snowfallCm": 0,
+      "low": -12,
+      "snowfallCm": 1,
       "snowfallMinCm": 0,
-      "snowfallMaxCm": 1,
+      "snowfallMaxCm": 2,
+      "models": 4
+     },
+     {
+      "date": "2026-12-29",
+      "weather": "雪",
+      "high": 1,
+      "low": -7,
+      "snowfallCm": 4,
+      "snowfallMinCm": 3,
+      "snowfallMaxCm": 13,
       "models": 4
      }
     ],
